@@ -1,0 +1,3018 @@
+[
+  {
+    "_id": "6401e2e012478b7ac35557b6",
+    "totalDiferenciaCliente": 1692360,
+    "ordenes": [
+      {
+        "_id": "6904bb08ad2aa53d6ab06337",
+        "total": 209300,
+        "cash": 0,
+        "transfer": 109300,
+        "debt": 100000,
+        "pagadoReal": 109300,
+        "diferencia": 100000,
+        "creada": "2025-10-31T10:35:05.002Z",
+        "modificada": "2025-11-16T18:11:15.864Z"
+      },
+      {
+        "_id": "699aee4896e8bc5dbf4383d3",
+        "total": 136740,
+        "cash": 0,
+        "transfer": 135090,
+        "debt": 1650,
+        "pagadoReal": 135090,
+        "diferencia": 1650,
+        "creada": "2026-02-22T08:53:45.013Z",
+        "modificada": "2026-03-26T17:41:49.180Z"
+      },
+      {
+        "_id": "69aeb34696e8bc5dbf4f0383",
+        "total": 284000,
+        "cash": 8000,
+        "transfer": 198000,
+        "debt": 78000,
+        "pagadoReal": 206000,
+        "diferencia": 78000,
+        "creada": "2026-03-09T08:47:18.903Z",
+        "modificada": "2026-04-02T21:24:38.034Z"
+      },
+      {
+        "_id": "69b2ad8096e8bc5dbf5153d8",
+        "total": 213000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 213000,
+        "pagadoReal": 0,
+        "diferencia": 213000,
+        "creada": "2026-03-12T09:11:44.503Z",
+        "modificada": "2026-03-12T09:12:00.652Z"
+      },
+      {
+        "_id": "69bbdcb496e8bc5dbf54f3f8",
+        "total": 272000,
+        "cash": 0,
+        "transfer": 200000,
+        "debt": 72000,
+        "pagadoReal": 200000,
+        "diferencia": 72000,
+        "creada": "2026-03-19T08:23:32.742Z",
+        "modificada": "2026-03-31T18:45:23.143Z"
+      },
+      {
+        "_id": "69bc08c083583c1a4ba729a0",
+        "total": 71500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 71500,
+        "pagadoReal": 0,
+        "diferencia": 71500,
+        "creada": "2026-03-19T11:31:28.443Z",
+        "modificada": "2026-03-19T11:32:20.422Z"
+      },
+      {
+        "_id": "69bebbe483583c1a4ba92146",
+        "total": 245680,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 245680,
+        "pagadoReal": 0,
+        "diferencia": 245680,
+        "creada": "2026-03-21T12:40:20.073Z",
+        "modificada": "2026-03-21T12:41:18.369Z"
+      },
+      {
+        "_id": "69bfe8a783583c1a4ba97bce",
+        "total": 134000,
+        "cash": 109700,
+        "transfer": 0,
+        "debt": 24300,
+        "pagadoReal": 109700,
+        "diferencia": 24300,
+        "creada": "2026-03-22T10:03:35.249Z",
+        "modificada": "2026-03-22T10:05:14.857Z"
+      },
+      {
+        "_id": "69c531f983583c1a4bab4396",
+        "total": 310020,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 310020,
+        "pagadoReal": 0,
+        "diferencia": 310020,
+        "creada": "2026-03-26T10:17:45.920Z",
+        "modificada": "2026-03-26T10:18:14.078Z"
+      },
+      {
+        "_id": "69c80ea883583c1a4bacd499",
+        "total": 215160,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 215160,
+        "pagadoReal": 0,
+        "diferencia": 215160,
+        "creada": "2026-03-28T14:23:52.146Z",
+        "modificada": "2026-03-28T14:24:44.002Z"
+      },
+      {
+        "_id": "69ca635d83583c1a4bad423d",
+        "total": 164050,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 164050,
+        "pagadoReal": 0,
+        "diferencia": 164050,
+        "creada": "2026-03-30T08:49:49.236Z",
+        "modificada": "2026-03-30T08:51:32.581Z"
+      },
+      {
+        "_id": "69cbb9a083583c1a4badeb80",
+        "total": 192000,
+        "cash": 190000,
+        "transfer": 0,
+        "debt": 2000,
+        "pagadoReal": 190000,
+        "diferencia": 2000,
+        "creada": "2026-03-31T09:10:08.218Z",
+        "modificada": "2026-04-05T10:01:29.073Z"
+      },
+      {
+        "_id": "69cfd63083583c1a4bb171c4",
+        "total": 195000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 195000,
+        "pagadoReal": 0,
+        "diferencia": 195000,
+        "creada": "2026-04-03T12:01:04.429Z",
+        "modificada": "2026-04-03T12:03:23.249Z"
+      }
+    ],
+    "cliente": "Fatima Caceres",
+    "cantidadOrdenes": 13
+  },
+  {
+    "_id": "6846c81c9547cc6c501f98a1",
+    "totalDiferenciaCliente": 1647325,
+    "ordenes": [
+      {
+        "_id": "6960e9d811fafbbb3e513555",
+        "total": 370470,
+        "cash": 120000,
+        "transfer": 113440,
+        "debt": 137030,
+        "pagadoReal": 233440,
+        "diferencia": 137030,
+        "creada": "2026-01-09T08:43:20.964Z",
+        "modificada": "2026-02-11T13:11:36.930Z"
+      },
+      {
+        "_id": "696a0841c8f8fe10bbed78e2",
+        "total": 1059940,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 1059940,
+        "pagadoReal": 0,
+        "diferencia": 1059940,
+        "creada": "2026-01-16T06:43:29.778Z",
+        "modificada": "2026-01-17T08:48:19.425Z"
+      },
+      {
+        "_id": "696baff5c8f8fe10bbefc5c2",
+        "total": 14880,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 14880,
+        "pagadoReal": 0,
+        "diferencia": 14880,
+        "creada": "2026-01-17T12:51:17.538Z",
+        "modificada": "2026-01-19T08:03:50.493Z"
+      },
+      {
+        "_id": "6970bd84c8f8fe10bbf3423c",
+        "total": 260000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 260000,
+        "pagadoReal": 0,
+        "diferencia": 260000,
+        "creada": "2026-01-21T08:50:28.223Z",
+        "modificada": "2026-01-22T19:02:34.257Z"
+      },
+      {
+        "_id": "69735ed3c8f8fe10bbf54b33",
+        "total": 149875,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 149875,
+        "pagadoReal": 0,
+        "diferencia": 149875,
+        "creada": "2026-01-23T08:43:15.132Z",
+        "modificada": "2026-01-24T08:01:58.603Z"
+      },
+      {
+        "_id": "6974b1bfc8f8fe10bbf71866",
+        "total": 361600,
+        "cash": 204000,
+        "transfer": 156000,
+        "debt": 1600,
+        "pagadoReal": 360000,
+        "diferencia": 1600,
+        "creada": "2026-01-24T08:49:19.217Z",
+        "modificada": "2026-01-29T12:44:38.052Z"
+      },
+      {
+        "_id": "697b6fdbc8f8fe10bbff36a1",
+        "total": 204000,
+        "cash": 180000,
+        "transfer": 0,
+        "debt": 24000,
+        "pagadoReal": 180000,
+        "diferencia": 24000,
+        "creada": "2026-01-29T11:34:03.238Z",
+        "modificada": "2026-01-30T08:21:11.417Z"
+      }
+    ],
+    "cliente": "Franco  Carnicero",
+    "cantidadOrdenes": 7
+  },
+  {
+    "_id": "68691a0c9ebc9f307015cef8",
+    "totalDiferenciaCliente": 1485920,
+    "ordenes": [
+      {
+        "_id": "69c28e5b83583c1a4baa3aeb",
+        "total": 64800,
+        "cash": 0,
+        "transfer": 40680,
+        "debt": 24120,
+        "pagadoReal": 40680,
+        "diferencia": 24120,
+        "creada": "2026-03-24T10:15:07.525Z",
+        "modificada": "2026-03-29T09:31:42.310Z"
+      },
+      {
+        "_id": "69c6a21e83583c1a4bac2a88",
+        "total": 539000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 539000,
+        "pagadoReal": 0,
+        "diferencia": 539000,
+        "creada": "2026-03-27T12:28:30.310Z",
+        "modificada": "2026-03-27T12:29:33.756Z"
+      },
+      {
+        "_id": "69d0131483583c1a4bb180f4",
+        "total": 922800,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 922800,
+        "pagadoReal": 0,
+        "diferencia": 922800,
+        "creada": "2026-04-03T16:20:52.955Z",
+        "modificada": "2026-04-03T19:33:23.908Z"
+      }
+    ],
+    "cliente": "parrilla salguero",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "643ecba06d82b8d7fa815a8a",
+    "totalDiferenciaCliente": 1103867.4,
+    "ordenes": [
+      {
+        "_id": "67702c355406ebf621a34ed8",
+        "total": 1197580,
+        "cash": 317100,
+        "transfer": 452000,
+        "debt": 241480,
+        "pagadoReal": 769100,
+        "diferencia": 428480,
+        "creada": "2024-12-28T13:49:57.356Z",
+        "modificada": "2025-01-05T08:31:16.566Z"
+      },
+      {
+        "_id": "6772f5305406ebf621a5260b",
+        "total": 228000,
+        "cash": 0,
+        "transfer": 99813,
+        "debt": 128187,
+        "pagadoReal": 99813,
+        "diferencia": 128187,
+        "creada": "2024-12-30T16:32:00.206Z",
+        "modificada": "2025-09-16T19:26:49.193Z"
+      },
+      {
+        "_id": "677412545406ebf621a62c3d",
+        "total": 664050,
+        "cash": 294711.6,
+        "transfer": 35668,
+        "debt": 333670.4,
+        "pagadoReal": 330379.6,
+        "diferencia": 333670.4,
+        "creada": "2024-12-31T12:48:36.880Z",
+        "modificada": "2025-10-06T09:26:58.779Z"
+      },
+      {
+        "_id": "69125940d57771e88a41fca8",
+        "total": 32500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 32500,
+        "pagadoReal": 0,
+        "diferencia": 32500,
+        "creada": "2025-11-10T18:29:36.546Z",
+        "modificada": "2025-11-10T18:29:36.546Z"
+      },
+      {
+        "_id": "6949756811fafbbb3e3cb98e",
+        "total": 140930,
+        "cash": 64000,
+        "transfer": 32850,
+        "debt": 44080,
+        "pagadoReal": 96850,
+        "diferencia": 44080,
+        "creada": "2025-12-22T13:44:24.150Z",
+        "modificada": "2026-01-19T08:06:49.444Z"
+      },
+      {
+        "_id": "694c070911fafbbb3e3ffb1f",
+        "total": 12700,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 12700,
+        "pagadoReal": 0,
+        "diferencia": 12700,
+        "creada": "2025-12-24T12:30:17.393Z",
+        "modificada": "2025-12-24T12:30:52.853Z"
+      },
+      {
+        "_id": "6984bd9ac8f8fe10bb0867f6",
+        "total": 3500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 3500,
+        "pagadoReal": 0,
+        "diferencia": 3500,
+        "creada": "2026-02-05T12:56:10.533Z",
+        "modificada": "2026-02-05T12:56:10.533Z"
+      },
+      {
+        "_id": "69927e7996e8bc5dbf3f9dad",
+        "total": 19960,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 19960,
+        "pagadoReal": 0,
+        "diferencia": 19960,
+        "creada": "2026-02-15T23:18:33.222Z",
+        "modificada": "2026-02-15T23:18:33.222Z"
+      },
+      {
+        "_id": "69948de496e8bc5dbf4026b9",
+        "total": 12500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 12500,
+        "pagadoReal": 0,
+        "diferencia": 12500,
+        "creada": "2026-02-17T12:48:52.194Z",
+        "modificada": "2026-02-17T12:49:14.627Z"
+      },
+      {
+        "_id": "69948efd96e8bc5dbf40280c",
+        "total": 2700,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 2700,
+        "pagadoReal": 0,
+        "diferencia": 2700,
+        "creada": "2026-02-17T12:53:33.575Z",
+        "modificada": "2026-02-17T12:53:44.337Z"
+      },
+      {
+        "_id": "6999c64996e8bc5dbf4327a7",
+        "total": 2850,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 2850,
+        "pagadoReal": 0,
+        "diferencia": 2850,
+        "creada": "2026-02-21T11:50:49.630Z",
+        "modificada": "2026-02-21T11:50:56.711Z"
+      },
+      {
+        "_id": "699b174f96e8bc5dbf43b55c",
+        "total": 12000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 12000,
+        "pagadoReal": 0,
+        "diferencia": 12000,
+        "creada": "2026-02-22T11:48:47.420Z",
+        "modificada": "2026-02-22T11:48:57.371Z"
+      },
+      {
+        "_id": "69bb12a096e8bc5dbf54e2d2",
+        "total": 41400,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 41400,
+        "pagadoReal": 0,
+        "diferencia": 41400,
+        "creada": "2026-03-18T18:01:20.279Z",
+        "modificada": "2026-03-18T18:01:20.279Z"
+      },
+      {
+        "_id": "69c14a9883583c1a4ba9f433",
+        "total": 12600,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 12600,
+        "pagadoReal": 0,
+        "diferencia": 12600,
+        "creada": "2026-03-23T11:13:44.732Z",
+        "modificada": "2026-03-23T11:14:25.135Z"
+      },
+      {
+        "_id": "69c90ee583583c1a4bacef95",
+        "total": 13240,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 13240,
+        "pagadoReal": 0,
+        "diferencia": 13240,
+        "creada": "2026-03-29T08:37:09.887Z",
+        "modificada": "2026-03-29T08:39:39.281Z"
+      },
+      {
+        "_id": "69cf115383583c1a4bb1012c",
+        "total": 3500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 3500,
+        "pagadoReal": 0,
+        "diferencia": 3500,
+        "creada": "2026-04-02T22:01:07.523Z",
+        "modificada": "2026-04-02T22:01:07.523Z"
+      }
+    ],
+    "cliente": "jonatan  romanos",
+    "cantidadOrdenes": 16
+  },
+  {
+    "_id": "63e571856d28ed39623a3999",
+    "totalDiferenciaCliente": 1080000,
+    "ordenes": [
+      {
+        "_id": "66e019777daa425f20280962",
+        "total": 420000,
+        "cash": 23000,
+        "transfer": 270000,
+        "debt": 127000,
+        "pagadoReal": 293000,
+        "diferencia": 127000,
+        "creada": "2024-09-10T07:03:35.301Z",
+        "modificada": "2025-11-07T11:03:57.695Z"
+      },
+      {
+        "_id": "6798d5df2c9908d330b96cc9",
+        "total": 370000,
+        "cash": 0,
+        "transfer": 360000,
+        "debt": 10000,
+        "pagadoReal": 360000,
+        "diferencia": 10000,
+        "creada": "2025-01-28T10:04:31.312Z",
+        "modificada": "2025-05-14T22:01:58.483Z"
+      },
+      {
+        "_id": "679b5e4f2c9908d330badd92",
+        "total": 570000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 570000,
+        "pagadoReal": 0,
+        "diferencia": 570000,
+        "creada": "2025-01-30T08:11:11.767Z",
+        "modificada": "2025-01-31T08:43:11.637Z"
+      },
+      {
+        "_id": "67a379c22c9908d330c13fe9",
+        "total": 468000,
+        "cash": 95000,
+        "transfer": 0,
+        "debt": 373000,
+        "pagadoReal": 95000,
+        "diferencia": 373000,
+        "creada": "2025-02-05T11:46:26.418Z",
+        "modificada": "2025-02-08T13:26:43.568Z"
+      }
+    ],
+    "cliente": "Roxana Cordoba",
+    "cantidadOrdenes": 4
+  },
+  {
+    "_id": "6429635e4bfa37755def6a55",
+    "totalDiferenciaCliente": 1061610,
+    "ordenes": [
+      {
+        "_id": "68bc1677df384571c041b004",
+        "total": 82000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 82000,
+        "pagadoReal": 0,
+        "diferencia": 82000,
+        "creada": "2025-09-06T08:09:43.431Z",
+        "modificada": "2025-09-08T08:30:15.005Z"
+      },
+      {
+        "_id": "68c04bacdf384571c0458a3b",
+        "total": 54000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 54000,
+        "pagadoReal": 0,
+        "diferencia": 54000,
+        "creada": "2025-09-09T12:45:48.925Z",
+        "modificada": "2025-09-10T07:54:23.247Z"
+      },
+      {
+        "_id": "68c15cff7cd2e36b52c0fc3c",
+        "total": 97500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 97500,
+        "pagadoReal": 0,
+        "diferencia": 97500,
+        "creada": "2025-09-10T08:11:59.406Z",
+        "modificada": "2025-09-11T07:59:04.646Z"
+      },
+      {
+        "_id": "68c45d0021151ab2920ad72a",
+        "total": 54000,
+        "cash": 4590,
+        "transfer": 29240,
+        "debt": 20170,
+        "pagadoReal": 33830,
+        "diferencia": 20170,
+        "creada": "2025-09-12T14:48:48.637Z",
+        "modificada": "2025-11-05T15:00:58.889Z"
+      },
+      {
+        "_id": "68d6744d21151ab2921b17ec",
+        "total": 78000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 78000,
+        "pagadoReal": 0,
+        "diferencia": 78000,
+        "creada": "2025-09-26T08:09:01.904Z",
+        "modificada": "2025-09-27T08:23:08.369Z"
+      },
+      {
+        "_id": "68ef8760ad2aa53d6a988094",
+        "total": 84000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 84000,
+        "pagadoReal": 0,
+        "diferencia": 84000,
+        "creada": "2025-10-15T08:37:04.436Z",
+        "modificada": "2025-10-16T06:54:47.358Z"
+      },
+      {
+        "_id": "69186a26000ee454c15d0834",
+        "total": 289300,
+        "cash": 0,
+        "transfer": 202000,
+        "debt": 87300,
+        "pagadoReal": 202000,
+        "diferencia": 87300,
+        "creada": "2025-11-15T08:55:18.848Z",
+        "modificada": "2025-11-24T08:46:00.127Z"
+      },
+      {
+        "_id": "693176ec527c55d9e156ef6b",
+        "total": 147000,
+        "cash": 140000,
+        "transfer": 3000,
+        "debt": 4000,
+        "pagadoReal": 143000,
+        "diferencia": 4000,
+        "creada": "2025-12-04T08:56:28.803Z",
+        "modificada": "2025-12-17T09:07:28.504Z"
+      },
+      {
+        "_id": "693ab182527c55d9e16103a8",
+        "total": 39000,
+        "cash": 6000,
+        "transfer": 0,
+        "debt": 33000,
+        "pagadoReal": 6000,
+        "diferencia": 33000,
+        "creada": "2025-12-11T08:56:50.660Z",
+        "modificada": "2025-12-19T12:28:49.948Z"
+      },
+      {
+        "_id": "693d52ea527c55d9e1650e45",
+        "total": 67150,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 67150,
+        "pagadoReal": 0,
+        "diferencia": 67150,
+        "creada": "2025-12-13T08:50:02.957Z",
+        "modificada": "2025-12-13T08:52:15.262Z"
+      },
+      {
+        "_id": "69414d14527c55d9e1689688",
+        "total": 106000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 106000,
+        "pagadoReal": 0,
+        "diferencia": 106000,
+        "creada": "2025-12-16T09:14:12.017Z",
+        "modificada": "2025-12-17T08:02:31.358Z"
+      },
+      {
+        "_id": "69429c76527c55d9e16a1464",
+        "total": 208000,
+        "cash": 0,
+        "transfer": 180000,
+        "debt": 28000,
+        "pagadoReal": 180000,
+        "diferencia": 28000,
+        "creada": "2025-12-17T09:05:10.014Z",
+        "modificada": "2025-12-26T08:39:33.795Z"
+      },
+      {
+        "_id": "69429c8e527c55d9e16a14b0",
+        "total": 153310,
+        "cash": 0,
+        "transfer": 100000,
+        "debt": 53310,
+        "pagadoReal": 100000,
+        "diferencia": 53310,
+        "creada": "2025-12-17T09:05:34.423Z",
+        "modificada": "2026-01-07T07:34:51.621Z"
+      },
+      {
+        "_id": "694a8ca111fafbbb3e3d388d",
+        "total": 175120,
+        "cash": 120000,
+        "transfer": 0,
+        "debt": 55120,
+        "pagadoReal": 120000,
+        "diferencia": 55120,
+        "creada": "2025-12-23T09:35:45.305Z",
+        "modificada": "2025-12-27T19:19:37.046Z"
+      },
+      {
+        "_id": "695058e211fafbbb3e42c3ee",
+        "total": 114790,
+        "cash": 100000,
+        "transfer": 0,
+        "debt": 14790,
+        "pagadoReal": 100000,
+        "diferencia": 14790,
+        "creada": "2025-12-27T19:08:34.735Z",
+        "modificada": "2025-12-30T08:16:05.994Z"
+      },
+      {
+        "_id": "696f6a4dc8f8fe10bbf212b2",
+        "total": 132000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 132000,
+        "pagadoReal": 0,
+        "diferencia": 132000,
+        "creada": "2026-01-20T08:43:09.521Z",
+        "modificada": "2026-01-20T08:46:35.466Z"
+      },
+      {
+        "_id": "699991dd96e8bc5dbf42f3fc",
+        "total": 65270,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 65269.99999999999,
+        "pagadoReal": 0,
+        "diferencia": 65270,
+        "creada": "2026-02-21T08:07:09.410Z",
+        "modificada": "2026-04-06T12:19:14.090Z"
+      }
+    ],
+    "cliente": "Jose Sebastian Gomez",
+    "cantidadOrdenes": 17
+  },
+  {
+    "_id": "6411ac82ebc21157c083a05f",
+    "totalDiferenciaCliente": 832555.8,
+    "ordenes": [
+      {
+        "_id": "65e1acc55a8049979540404b",
+        "total": 234500,
+        "cash": 127030,
+        "transfer": 675,
+        "debt": 106795,
+        "pagadoReal": 127705,
+        "diferencia": 106795,
+        "creada": "2024-03-01T07:24:05.142Z",
+        "modificada": "2024-11-09T05:53:36.449Z"
+      },
+      {
+        "_id": "65e47b4d5a8049979545cc5b",
+        "total": 100500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 100500,
+        "pagadoReal": 0,
+        "diferencia": 100500,
+        "creada": "2024-03-03T10:29:49.581Z",
+        "modificada": "2024-03-03T10:30:09.204Z"
+      },
+      {
+        "_id": "65e7260f5a804997954ba1e8",
+        "total": 309500.4,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 309500.4,
+        "pagadoReal": 0,
+        "diferencia": 309500.4,
+        "creada": "2024-03-05T11:02:55.661Z",
+        "modificada": "2024-03-06T05:56:25.897Z"
+      },
+      {
+        "_id": "6628c8a55a64a2c94314a529",
+        "total": 275000.4,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 275000.4,
+        "pagadoReal": 0,
+        "diferencia": 275000.4,
+        "creada": "2024-04-24T05:53:57.010Z",
+        "modificada": "2024-04-25T06:03:45.966Z"
+      },
+      {
+        "_id": "67373351ac11c92ebf8e5203",
+        "total": 215000,
+        "cash": 30000,
+        "transfer": 170000,
+        "debt": 15000,
+        "pagadoReal": 200000,
+        "diferencia": 15000,
+        "creada": "2024-11-15T08:41:05.911Z",
+        "modificada": "2024-12-18T20:48:10.857Z"
+      },
+      {
+        "_id": "67374863ac11c92ebf8e76a8",
+        "total": 60760,
+        "cash": 0,
+        "transfer": 50000,
+        "debt": 10760,
+        "pagadoReal": 50000,
+        "diferencia": 10760,
+        "creada": "2024-11-15T10:10:59.768Z",
+        "modificada": "2025-03-04T20:33:29.984Z"
+      },
+      {
+        "_id": "673873f0ac11c92ebf908d49",
+        "total": 215000,
+        "cash": 0,
+        "transfer": 200000,
+        "debt": 15000,
+        "pagadoReal": 200000,
+        "diferencia": 15000,
+        "creada": "2024-11-16T07:29:04.964Z",
+        "modificada": "2026-03-23T12:04:42.450Z"
+      }
+    ],
+    "cliente": "Rodrigo Martel",
+    "cantidadOrdenes": 7
+  },
+  {
+    "_id": "68da6dd421151ab2921e0043",
+    "totalDiferenciaCliente": 701940,
+    "ordenes": [
+      {
+        "_id": "6955031911fafbbb3e47742b",
+        "total": 737940,
+        "cash": 0,
+        "transfer": 36000,
+        "debt": 701940,
+        "pagadoReal": 36000,
+        "diferencia": 701940,
+        "creada": "2025-12-31T08:03:53.759Z",
+        "modificada": "2026-02-11T13:14:24.235Z"
+      }
+    ],
+    "cliente": "CELSO SAN JOSE REMIGIO LOPEZ",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "684ad3c99547cc6c5023c7bb",
+    "totalDiferenciaCliente": 616755,
+    "ordenes": [
+      {
+        "_id": "68f24ce7ad2aa53d6a9bb5ee",
+        "total": 249550,
+        "cash": 44130,
+        "transfer": 0,
+        "debt": 205420,
+        "pagadoReal": 44130,
+        "diferencia": 205420,
+        "creada": "2025-10-17T11:04:23.230Z",
+        "modificada": "2025-10-22T10:16:54.062Z"
+      },
+      {
+        "_id": "68f8c79bad2aa53d6aa279ae",
+        "total": 94000,
+        "cash": 4000,
+        "transfer": 84000,
+        "debt": 6000,
+        "pagadoReal": 88000,
+        "diferencia": 6000,
+        "creada": "2025-10-22T09:01:31.963Z",
+        "modificada": "2025-12-04T21:42:41.274Z"
+      },
+      {
+        "_id": "690cc4a164c91b18e9afa7be",
+        "total": 35475,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 35475,
+        "pagadoReal": 0,
+        "diferencia": 35475,
+        "creada": "2025-11-06T12:54:09.862Z",
+        "modificada": "2025-11-06T12:54:09.862Z"
+      },
+      {
+        "_id": "6915c756000ee454c159af10",
+        "total": 86000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 86000,
+        "pagadoReal": 0,
+        "diferencia": 86000,
+        "creada": "2025-11-13T08:56:06.246Z",
+        "modificada": "2025-11-14T06:56:52.668Z"
+      },
+      {
+        "_id": "693971a0527c55d9e15ec531",
+        "total": 27000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 27000,
+        "pagadoReal": 0,
+        "diferencia": 27000,
+        "creada": "2025-12-10T10:12:00.587Z",
+        "modificada": "2025-12-10T10:12:08.831Z"
+      },
+      {
+        "_id": "6946aeb811fafbbb3e39ab60",
+        "total": 20160,
+        "cash": 0,
+        "transfer": 4300,
+        "debt": 15860,
+        "pagadoReal": 4300,
+        "diferencia": 15860,
+        "creada": "2025-12-20T11:12:08.989Z",
+        "modificada": "2026-01-03T09:05:02.044Z"
+      },
+      {
+        "_id": "69493a2e11fafbbb3e3bdcc4",
+        "total": 27000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 27000,
+        "pagadoReal": 0,
+        "diferencia": 27000,
+        "creada": "2025-12-22T09:31:42.666Z",
+        "modificada": "2025-12-23T08:54:36.980Z"
+      },
+      {
+        "_id": "696a3ec4c8f8fe10bbee5662",
+        "total": 11760,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 11760,
+        "pagadoReal": 0,
+        "diferencia": 11760,
+        "creada": "2026-01-16T10:36:04.145Z",
+        "modificada": "2026-01-17T08:48:19.425Z"
+      },
+      {
+        "_id": "69cfcf7883583c1a4bb15cd3",
+        "total": 202240,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 202240,
+        "pagadoReal": 0,
+        "diferencia": 202240,
+        "creada": "2026-04-03T11:32:24.121Z",
+        "modificada": "2026-04-03T11:33:03.952Z"
+      }
+    ],
+    "cliente": "Ariel  Lopez",
+    "cantidadOrdenes": 9
+  },
+  {
+    "_id": "6410316439a8f3c80efd6899",
+    "totalDiferenciaCliente": 610315,
+    "ordenes": [
+      {
+        "_id": "6756af225406ebf62189e9a0",
+        "total": 307240,
+        "cash": 165255,
+        "transfer": 110000,
+        "debt": 31985,
+        "pagadoReal": 275255,
+        "diferencia": 31985,
+        "creada": "2024-12-09T05:49:38.579Z",
+        "modificada": "2024-12-13T05:49:31.945Z"
+      },
+      {
+        "_id": "6757fe615406ebf6218b112d",
+        "total": 365600,
+        "cash": 266000,
+        "transfer": 0,
+        "debt": 99600,
+        "pagadoReal": 266000,
+        "diferencia": 99600,
+        "creada": "2024-12-10T05:40:01.244Z",
+        "modificada": "2025-07-10T13:15:47.798Z"
+      },
+      {
+        "_id": "675955dd5406ebf6218c35dd",
+        "total": 251000,
+        "cash": 200000,
+        "transfer": 0,
+        "debt": 51000,
+        "pagadoReal": 200000,
+        "diferencia": 51000,
+        "creada": "2024-12-11T06:05:33.425Z",
+        "modificada": "2025-10-14T13:21:20.690Z"
+      },
+      {
+        "_id": "675aa4525406ebf6218d3f43",
+        "total": 328290,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 328290,
+        "pagadoReal": 0,
+        "diferencia": 328290,
+        "creada": "2024-12-12T05:52:34.740Z",
+        "modificada": "2024-12-12T05:54:37.963Z"
+      },
+      {
+        "_id": "675aec2a5406ebf6218d8d9f",
+        "total": 73500,
+        "cash": 50000,
+        "transfer": 0,
+        "debt": 23500,
+        "pagadoReal": 50000,
+        "diferencia": 23500,
+        "creada": "2024-12-12T10:59:06.837Z",
+        "modificada": "2026-02-07T06:53:12.732Z"
+      },
+      {
+        "_id": "675bf7975406ebf6218e7e15",
+        "total": 148580,
+        "cash": 0,
+        "transfer": 128000,
+        "debt": 20580,
+        "pagadoReal": 128000,
+        "diferencia": 20580,
+        "creada": "2024-12-13T06:00:07.492Z",
+        "modificada": "2025-07-02T19:14:49.719Z"
+      },
+      {
+        "_id": "676fbb585406ebf621a24918",
+        "total": 563160,
+        "cash": 526000,
+        "transfer": 0,
+        "debt": 37160,
+        "pagadoReal": 526000,
+        "diferencia": 37160,
+        "creada": "2024-12-28T05:48:24.464Z",
+        "modificada": "2025-07-06T07:32:15.963Z"
+      },
+      {
+        "_id": "67862ac518bcbc307a5cf277",
+        "total": 79200,
+        "cash": 20000,
+        "transfer": 41000,
+        "debt": 18200,
+        "pagadoReal": 61000,
+        "diferencia": 18200,
+        "creada": "2025-01-14T06:13:41.719Z",
+        "modificada": "2025-03-04T11:01:08.863Z"
+      }
+    ],
+    "cliente": "eduardo juncos",
+    "cantidadOrdenes": 8
+  },
+  {
+    "_id": "63b35017c8417812a2fc446a",
+    "totalDiferenciaCliente": 541800,
+    "ordenes": [
+      {
+        "_id": "6987266bc8f8fe10bb09f411",
+        "total": 190250,
+        "cash": 0,
+        "transfer": 74300,
+        "debt": 115950,
+        "pagadoReal": 74300,
+        "diferencia": 115950,
+        "creada": "2026-02-07T08:47:55.600Z",
+        "modificada": "2026-02-22T20:13:57.473Z"
+      },
+      {
+        "_id": "69872986c8f8fe10bb09f745",
+        "total": 24000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 24000,
+        "pagadoReal": 0,
+        "diferencia": 24000,
+        "creada": "2026-02-07T09:01:10.417Z",
+        "modificada": "2026-02-09T08:17:05.500Z"
+      },
+      {
+        "_id": "6989c7f7c8f8fe10bb0bb233",
+        "total": 138000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 138000,
+        "pagadoReal": 0,
+        "diferencia": 138000,
+        "creada": "2026-02-09T08:41:43.423Z",
+        "modificada": "2026-02-12T00:08:42.479Z"
+      },
+      {
+        "_id": "698cc504c8f8fe10bb0de751",
+        "total": 45000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 45000,
+        "pagadoReal": 0,
+        "diferencia": 45000,
+        "creada": "2026-02-11T15:05:56.410Z",
+        "modificada": "2026-02-12T20:51:11.031Z"
+      },
+      {
+        "_id": "6998737596e8bc5dbf4285a4",
+        "total": 97350,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 97350,
+        "pagadoReal": 0,
+        "diferencia": 97350,
+        "creada": "2026-02-20T11:45:09.735Z",
+        "modificada": "2026-02-20T11:47:43.885Z"
+      },
+      {
+        "_id": "699eded596e8bc5dbf44c5ad",
+        "total": 46000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 46000,
+        "pagadoReal": 0,
+        "diferencia": 46000,
+        "creada": "2026-02-25T08:36:53.437Z",
+        "modificada": "2026-03-10T08:40:27.127Z"
+      },
+      {
+        "_id": "69a81fef96e8bc5dbf48fa3b",
+        "total": 188000,
+        "cash": 0,
+        "transfer": 180000,
+        "debt": 8000,
+        "pagadoReal": 180000,
+        "diferencia": 8000,
+        "creada": "2026-03-04T09:05:03.997Z",
+        "modificada": "2026-03-10T08:41:40.147Z"
+      },
+      {
+        "_id": "69b2fc0e96e8bc5dbf519674",
+        "total": 67500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 67500,
+        "pagadoReal": 0,
+        "diferencia": 67500,
+        "creada": "2026-03-12T14:46:54.985Z",
+        "modificada": "2026-03-12T14:46:54.985Z"
+      }
+    ],
+    "cliente": "Viviana Flores",
+    "cantidadOrdenes": 8
+  },
+  {
+    "_id": "640c4ca277c71dcb26e1fc7e",
+    "totalDiferenciaCliente": 532775,
+    "ordenes": [
+      {
+        "_id": "67adddf32c9908d330cac180",
+        "total": 20720,
+        "cash": 0,
+        "transfer": 16545,
+        "debt": 4175,
+        "pagadoReal": 16545,
+        "diferencia": 4175,
+        "creada": "2025-02-13T08:56:35.808Z",
+        "modificada": "2025-02-17T08:31:49.864Z"
+      },
+      {
+        "_id": "67b486e519ef94c4e06dcb96",
+        "total": 82000,
+        "cash": 61500,
+        "transfer": 15000,
+        "debt": 5500,
+        "pagadoReal": 76500,
+        "diferencia": 5500,
+        "creada": "2025-02-18T10:11:01.124Z",
+        "modificada": "2025-02-18T10:12:40.557Z"
+      },
+      {
+        "_id": "67b4878d19ef94c4e06dcc47",
+        "total": 228000,
+        "cash": 0,
+        "transfer": 23000,
+        "debt": 205000,
+        "pagadoReal": 23000,
+        "diferencia": 205000,
+        "creada": "2025-02-18T10:13:49.808Z",
+        "modificada": "2025-02-21T13:33:37.154Z"
+      },
+      {
+        "_id": "67b8ab3e19ef94c4e0713364",
+        "total": 125400,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 125400,
+        "pagadoReal": 0,
+        "diferencia": 125400,
+        "creada": "2025-02-21T13:35:10.663Z",
+        "modificada": "2025-02-21T13:35:21.075Z"
+      },
+      {
+        "_id": "67cee8b7398553c711faec22",
+        "total": 59000,
+        "cash": 0,
+        "transfer": 15000,
+        "debt": 44000,
+        "pagadoReal": 15000,
+        "diferencia": 44000,
+        "creada": "2025-03-10T10:27:19.291Z",
+        "modificada": "2025-03-10T10:28:06.562Z"
+      },
+      {
+        "_id": "67d81d82398553c7110234e2",
+        "total": 147000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 147000,
+        "pagadoReal": 0,
+        "diferencia": 147000,
+        "creada": "2025-03-17T10:02:58.259Z",
+        "modificada": "2025-03-17T10:04:23.310Z"
+      },
+      {
+        "_id": "680103655755b29a430703ee",
+        "total": 28700,
+        "cash": 0,
+        "transfer": 27000,
+        "debt": 1700,
+        "pagadoReal": 27000,
+        "diferencia": 1700,
+        "creada": "2025-04-17T10:34:29.366Z",
+        "modificada": "2025-04-26T18:46:39.444Z"
+      }
+    ],
+    "cliente": "Edgardo Muñoz",
+    "cantidadOrdenes": 7
+  },
+  {
+    "_id": "6427586cbd1fe7e8022da92d",
+    "totalDiferenciaCliente": 475600,
+    "ordenes": [
+      {
+        "_id": "69c69a2d83583c1a4bac06f8",
+        "total": 187980,
+        "cash": 0,
+        "transfer": 151000,
+        "debt": 36980,
+        "pagadoReal": 151000,
+        "diferencia": 36980,
+        "creada": "2026-03-27T11:54:37.648Z",
+        "modificada": "2026-04-04T13:08:47.478Z"
+      },
+      {
+        "_id": "69cd18a583583c1a4baeb6bf",
+        "total": 105000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 105000,
+        "pagadoReal": 0,
+        "diferencia": 105000,
+        "creada": "2026-04-01T10:07:49.881Z",
+        "modificada": "2026-04-01T10:08:39.668Z"
+      },
+      {
+        "_id": "69ce944c83583c1a4bb00026",
+        "total": 187000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 187000,
+        "pagadoReal": 0,
+        "diferencia": 187000,
+        "creada": "2026-04-02T13:07:40.376Z",
+        "modificada": "2026-04-02T13:15:58.044Z"
+      },
+      {
+        "_id": "69d12aa083583c1a4bb2a92b",
+        "total": 146620,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 146620,
+        "pagadoReal": 0,
+        "diferencia": 146620,
+        "creada": "2026-04-04T12:13:36.177Z",
+        "modificada": "2026-04-04T12:20:47.681Z"
+      }
+    ],
+    "cliente": "Karen Ustarroz",
+    "cantidadOrdenes": 4
+  },
+  {
+    "_id": "63b3504fc8417812a2fc4487",
+    "totalDiferenciaCliente": 385950,
+    "ordenes": [
+      {
+        "_id": "69ce9eca83583c1a4bb0144b",
+        "total": 404950,
+        "cash": 0,
+        "transfer": 400000,
+        "debt": 4950,
+        "pagadoReal": 400000,
+        "diferencia": 4950,
+        "creada": "2026-04-02T13:52:26.383Z",
+        "modificada": "2026-04-04T10:38:51.697Z"
+      },
+      {
+        "_id": "69d0f65f83583c1a4bb24efd",
+        "total": 381000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 381000,
+        "pagadoReal": 0,
+        "diferencia": 381000,
+        "creada": "2026-04-04T08:30:39.484Z",
+        "modificada": "2026-04-04T08:31:41.608Z"
+      }
+    ],
+    "cliente": "Laura Ruiz Diaz",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "65bb724d5a80499795f22502",
+    "totalDiferenciaCliente": 370520,
+    "ordenes": [
+      {
+        "_id": "69bd52c883583c1a4ba7d107",
+        "total": 178800,
+        "cash": 113580,
+        "transfer": 0,
+        "debt": 65220,
+        "pagadoReal": 113580,
+        "diferencia": 65220,
+        "creada": "2026-03-20T10:59:36.361Z",
+        "modificada": "2026-04-02T21:00:53.852Z"
+      },
+      {
+        "_id": "69c7cccf83583c1a4baca477",
+        "total": 108000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 108000,
+        "pagadoReal": 0,
+        "diferencia": 108000,
+        "creada": "2026-03-28T09:42:55.068Z",
+        "modificada": "2026-03-28T09:48:26.413Z"
+      },
+      {
+        "_id": "69ce97a783583c1a4bb012fc",
+        "total": 197300,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 197300,
+        "pagadoReal": 0,
+        "diferencia": 197300,
+        "creada": "2026-04-02T13:21:59.645Z",
+        "modificada": "2026-04-02T13:22:38.154Z"
+      }
+    ],
+    "cliente": "raquel paredes",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "65c75d2b5a804997950b580a",
+    "totalDiferenciaCliente": 279000,
+    "ordenes": [
+      {
+        "_id": "69c51f9283583c1a4bab28d7",
+        "total": 155000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 155000,
+        "pagadoReal": 0,
+        "diferencia": 155000,
+        "creada": "2026-03-26T08:59:14.291Z",
+        "modificada": "2026-03-26T08:59:37.525Z"
+      },
+      {
+        "_id": "69cbd6a083583c1a4bae0376",
+        "total": 124000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 124000,
+        "pagadoReal": 0,
+        "diferencia": 124000,
+        "creada": "2026-03-31T11:13:52.431Z",
+        "modificada": "2026-03-31T11:14:32.675Z"
+      }
+    ],
+    "cliente": "dorotea  Itati",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "641060a039a8f3c80efef120",
+    "totalDiferenciaCliente": 271202,
+    "ordenes": [
+      {
+        "_id": "69bd4aff83583c1a4ba7c0a7",
+        "total": 354300,
+        "cash": 154220,
+        "transfer": 197258,
+        "debt": 2822,
+        "pagadoReal": 351478,
+        "diferencia": 2822,
+        "creada": "2026-03-20T10:26:23.615Z",
+        "modificada": "2026-04-02T08:42:24.030Z"
+      },
+      {
+        "_id": "69c7d9ff83583c1a4bacab15",
+        "total": 52810,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 52810,
+        "pagadoReal": 0,
+        "diferencia": 52810,
+        "creada": "2026-03-28T10:39:11.769Z",
+        "modificada": "2026-03-28T10:40:07.839Z"
+      },
+      {
+        "_id": "69cf010683583c1a4bb0394b",
+        "total": 215570,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 215570,
+        "pagadoReal": 0,
+        "diferencia": 215570,
+        "creada": "2026-04-02T20:51:34.137Z",
+        "modificada": "2026-04-02T20:51:59.162Z"
+      }
+    ],
+    "cliente": "Lucas Itati",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "643695ec0f2e9aaad850d84d",
+    "totalDiferenciaCliente": 221190,
+    "ordenes": [
+      {
+        "_id": "69bd5fad83583c1a4ba7d444",
+        "total": 221190,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 221190,
+        "pagadoReal": 0,
+        "diferencia": 221190,
+        "creada": "2026-03-20T11:54:37.800Z",
+        "modificada": "2026-03-20T11:55:43.029Z"
+      }
+    ],
+    "cliente": "Silver Mendoza",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "689dee07df384571c025749d",
+    "totalDiferenciaCliente": 206000,
+    "ordenes": [
+      {
+        "_id": "69cd384c83583c1a4baef7d2",
+        "total": 206000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 206000,
+        "pagadoReal": 0,
+        "diferencia": 206000,
+        "creada": "2026-04-01T12:22:52.754Z",
+        "modificada": "2026-04-01T12:23:34.567Z"
+      }
+    ],
+    "cliente": "Veronica Nogeira Gediatrico",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "640f329b44ae57c9de8bd7d8",
+    "totalDiferenciaCliente": 199820,
+    "ordenes": [
+      {
+        "_id": "66ae28396d80bb93f95e5827",
+        "total": 17420,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 17420,
+        "pagadoReal": 0,
+        "diferencia": 17420,
+        "creada": "2024-08-03T09:53:13.960Z",
+        "modificada": "2025-02-17T09:09:41.284Z"
+      },
+      {
+        "_id": "66f2d09a7daa425f20373c74",
+        "total": 63400,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 63400,
+        "pagadoReal": 0,
+        "diferencia": 63400,
+        "creada": "2024-09-24T11:45:46.497Z",
+        "modificada": "2025-02-17T09:11:27.405Z"
+      },
+      {
+        "_id": "67011ca0d6d1f388a82cdedb",
+        "total": 14500,
+        "cash": 9500,
+        "transfer": 0,
+        "debt": 5000,
+        "pagadoReal": 9500,
+        "diferencia": 5000,
+        "creada": "2024-10-05T08:01:52.077Z",
+        "modificada": "2025-02-17T09:18:29.052Z"
+      },
+      {
+        "_id": "67210f0bda01dfcbde02717c",
+        "total": 17000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 17000,
+        "pagadoReal": 0,
+        "diferencia": 17000,
+        "creada": "2024-10-29T13:36:27.064Z",
+        "modificada": "2025-02-17T09:14:05.115Z"
+      },
+      {
+        "_id": "67225bd1da01dfcbde035961",
+        "total": 40000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 40000,
+        "pagadoReal": 0,
+        "diferencia": 40000,
+        "creada": "2024-10-30T13:16:17.179Z",
+        "modificada": "2025-02-17T09:14:21.221Z"
+      },
+      {
+        "_id": "6984893dc8f8fe10bb07c92f",
+        "total": 13500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 13500,
+        "pagadoReal": 0,
+        "diferencia": 13500,
+        "creada": "2026-02-05T09:12:45.636Z",
+        "modificada": "2026-02-05T09:30:21.626Z"
+      },
+      {
+        "_id": "69b9627d96e8bc5dbf546255",
+        "total": 169500,
+        "cash": 126000,
+        "transfer": 0,
+        "debt": 43500,
+        "pagadoReal": 126000,
+        "diferencia": 43500,
+        "creada": "2026-03-17T11:17:33.122Z",
+        "modificada": "2026-03-17T12:03:17.896Z"
+      }
+    ],
+    "cliente": "consumidor  final",
+    "cantidadOrdenes": 7
+  },
+  {
+    "_id": "64ad3e6565a72dbd11acf3a5",
+    "totalDiferenciaCliente": 199780,
+    "ordenes": [
+      {
+        "_id": "6943e5d3527c55d9e16bb9bd",
+        "total": 35525,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 35525,
+        "pagadoReal": 0,
+        "diferencia": 35525,
+        "creada": "2025-12-18T08:30:27.231Z",
+        "modificada": "2025-12-18T08:33:58.986Z"
+      },
+      {
+        "_id": "69b6b94c96e8bc5dbf530e53",
+        "total": 43980,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 43980,
+        "pagadoReal": 0,
+        "diferencia": 43980,
+        "creada": "2026-03-15T10:51:08.553Z",
+        "modificada": "2026-03-15T10:52:13.547Z"
+      },
+      {
+        "_id": "69b98dbb96e8bc5dbf547a4f",
+        "total": 12250,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 12250,
+        "pagadoReal": 0,
+        "diferencia": 12250,
+        "creada": "2026-03-17T14:22:03.440Z",
+        "modificada": "2026-03-17T14:22:13.844Z"
+      },
+      {
+        "_id": "69d2573e83583c1a4bb35c82",
+        "total": 108025,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 108025,
+        "pagadoReal": 0,
+        "diferencia": 108025,
+        "creada": "2026-04-05T09:36:14.607Z",
+        "modificada": "2026-04-05T09:39:41.168Z"
+      }
+    ],
+    "cliente": "Claudio Garrigo",
+    "cantidadOrdenes": 4
+  },
+  {
+    "_id": "68e9466821151ab2922e94bc",
+    "totalDiferenciaCliente": 192420,
+    "ordenes": [
+      {
+        "_id": "6921d2ca5a707dbdcd03c2f3",
+        "total": 18500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 18500,
+        "pagadoReal": 0,
+        "diferencia": 18500,
+        "creada": "2025-11-22T12:12:10.598Z",
+        "modificada": "2025-11-22T12:13:07.149Z"
+      },
+      {
+        "_id": "69500f4811fafbbb3e4293a1",
+        "total": 17920,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 17920,
+        "pagadoReal": 0,
+        "diferencia": 17920,
+        "creada": "2025-12-27T13:54:32.216Z",
+        "modificada": "2025-12-27T13:56:22.457Z"
+      },
+      {
+        "_id": "6953f8b211fafbbb3e465ab1",
+        "total": 14000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 14000,
+        "pagadoReal": 0,
+        "diferencia": 14000,
+        "creada": "2025-12-30T13:07:14.365Z",
+        "modificada": "2025-12-30T13:08:48.002Z"
+      },
+      {
+        "_id": "6953fd6d11fafbbb3e465cf4",
+        "total": 1200,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 1200,
+        "pagadoReal": 0,
+        "diferencia": 1200,
+        "creada": "2025-12-30T13:27:25.486Z",
+        "modificada": "2025-12-30T13:27:34.508Z"
+      },
+      {
+        "_id": "695957ec11fafbbb3e4b0b6a",
+        "total": 31880,
+        "cash": 0,
+        "transfer": 30000,
+        "debt": 1880,
+        "pagadoReal": 30000,
+        "diferencia": 1880,
+        "creada": "2026-01-03T14:54:52.006Z",
+        "modificada": "2026-03-07T15:48:31.132Z"
+      },
+      {
+        "_id": "6962865111fafbbb3e531a67",
+        "total": 43200,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 43200,
+        "pagadoReal": 0,
+        "diferencia": 43200,
+        "creada": "2026-01-10T14:03:13.648Z",
+        "modificada": "2026-01-10T14:11:19.334Z"
+      },
+      {
+        "_id": "696bcab5c8f8fe10bbefe7bc",
+        "total": 23000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 23000,
+        "pagadoReal": 0,
+        "diferencia": 23000,
+        "creada": "2026-01-17T14:45:25.339Z",
+        "modificada": "2026-01-17T14:45:47.971Z"
+      },
+      {
+        "_id": "69739781c8f8fe10bbf61ad0",
+        "total": 43920,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 43920,
+        "pagadoReal": 0,
+        "diferencia": 43920,
+        "creada": "2026-01-23T12:45:05.552Z",
+        "modificada": "2026-01-23T12:45:59.549Z"
+      },
+      {
+        "_id": "697a87b0c8f8fe10bbfe00b1",
+        "total": 14700,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 14700,
+        "pagadoReal": 0,
+        "diferencia": 14700,
+        "creada": "2026-01-28T19:03:28.598Z",
+        "modificada": "2026-01-28T19:03:28.598Z"
+      },
+      {
+        "_id": "698605b4c8f8fe10bb090fbc",
+        "total": 14100,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 14100,
+        "pagadoReal": 0,
+        "diferencia": 14100,
+        "creada": "2026-02-06T12:16:04.387Z",
+        "modificada": "2026-02-06T12:17:38.384Z"
+      }
+    ],
+    "cliente": "Ricky Fernandez",
+    "cantidadOrdenes": 10
+  },
+  {
+    "_id": "677ce99418bcbc307a5608d0",
+    "totalDiferenciaCliente": 192000,
+    "ordenes": [
+      {
+        "_id": "69c134cf83583c1a4ba9d83a",
+        "total": 192000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 192000,
+        "pagadoReal": 0,
+        "diferencia": 192000,
+        "creada": "2026-03-23T09:40:47.070Z",
+        "modificada": "2026-03-23T09:41:23.198Z"
+      }
+    ],
+    "cliente": "Leo Aguero",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "643bdd6f1708e5ab4949c86a",
+    "totalDiferenciaCliente": 168555,
+    "ordenes": [
+      {
+        "_id": "687b9a0ea91fb5f072fa73d5",
+        "total": 258130,
+        "cash": 140200,
+        "transfer": 92900,
+        "debt": 25230,
+        "pagadoReal": 233100,
+        "diferencia": 25030,
+        "creada": "2025-07-19T10:13:50.134Z",
+        "modificada": "2025-09-10T12:06:27.715Z"
+      },
+      {
+        "_id": "68bd6c7edf384571c0432910",
+        "total": 121240,
+        "cash": 120000,
+        "transfer": 0,
+        "debt": 1240,
+        "pagadoReal": 120000,
+        "diferencia": 1240,
+        "creada": "2025-09-07T08:29:02.730Z",
+        "modificada": "2025-09-07T08:30:20.358Z"
+      },
+      {
+        "_id": "68d6765c21151ab2921b2932",
+        "total": 108000,
+        "cash": 1900,
+        "transfer": 100000,
+        "debt": 4800,
+        "pagadoReal": 101900,
+        "diferencia": 6100,
+        "creada": "2025-09-26T08:17:48.662Z",
+        "modificada": "2025-10-28T08:14:12.998Z"
+      },
+      {
+        "_id": "690f673b64c91b18e9b3230c",
+        "total": 90825,
+        "cash": 81000,
+        "transfer": 6200,
+        "debt": 3000,
+        "pagadoReal": 87200,
+        "diferencia": 3625,
+        "creada": "2025-11-08T12:52:27.772Z",
+        "modificada": "2026-03-22T09:47:38.587Z"
+      },
+      {
+        "_id": "6936bda1527c55d9e15c88b7",
+        "total": 60760,
+        "cash": 500,
+        "transfer": 24000,
+        "debt": 36000,
+        "pagadoReal": 24500,
+        "diferencia": 36260,
+        "creada": "2025-12-08T08:59:29.629Z",
+        "modificada": "2026-03-15T08:19:19.848Z"
+      },
+      {
+        "_id": "693c3de7527c55d9e1632886",
+        "total": 71680,
+        "cash": 7100,
+        "transfer": 14600,
+        "debt": 50000,
+        "pagadoReal": 21700,
+        "diferencia": 49980,
+        "creada": "2025-12-12T13:08:07.507Z",
+        "modificada": "2026-03-22T09:47:00.237Z"
+      },
+      {
+        "_id": "69906eddc8f8fe10bb10d724",
+        "total": 144570,
+        "cash": 100000,
+        "transfer": 0,
+        "debt": 44570,
+        "pagadoReal": 100000,
+        "diferencia": 44570,
+        "creada": "2026-02-14T09:47:25.636Z",
+        "modificada": "2026-02-14T09:48:07.839Z"
+      },
+      {
+        "_id": "69c7ba0983583c1a4bac98c0",
+        "total": 81750,
+        "cash": 80000,
+        "transfer": 0,
+        "debt": 1750,
+        "pagadoReal": 80000,
+        "diferencia": 1750,
+        "creada": "2026-03-28T08:22:49.230Z",
+        "modificada": "2026-03-28T08:23:43.212Z"
+      }
+    ],
+    "cliente": "Leonardo Miguel Putilla",
+    "cantidadOrdenes": 8
+  },
+  {
+    "_id": "64ad49fb65a72dbd11ad48a1",
+    "totalDiferenciaCliente": 161965.4,
+    "ordenes": [
+      {
+        "_id": "65eb43315a804997955a78fc",
+        "total": 54565,
+        "cash": 30000,
+        "transfer": 13700,
+        "debt": 10865,
+        "pagadoReal": 43700,
+        "diferencia": 10865,
+        "creada": "2024-03-08T13:56:17.526Z",
+        "modificada": "2024-04-11T11:55:25.663Z"
+      },
+      {
+        "_id": "661a7fdd2b887210ee2668d4",
+        "total": 82000,
+        "cash": 62000,
+        "transfer": 16900,
+        "debt": 1030,
+        "pagadoReal": 78900,
+        "diferencia": 3100,
+        "creada": "2024-04-13T09:51:41.410Z",
+        "modificada": "2025-10-17T08:33:24.256Z"
+      },
+      {
+        "_id": "663bae5f59487334031e03c6",
+        "total": 14000,
+        "cash": 10000,
+        "transfer": 0,
+        "debt": 4000,
+        "pagadoReal": 10000,
+        "diferencia": 4000,
+        "creada": "2024-05-08T13:54:55.944Z",
+        "modificada": "2024-05-08T13:55:04.710Z"
+      },
+      {
+        "_id": "6648e1f149ea9b51b3e962c5",
+        "total": 23000,
+        "cash": 19000,
+        "transfer": 0,
+        "debt": 4000,
+        "pagadoReal": 19000,
+        "diferencia": 4000,
+        "creada": "2024-05-18T14:14:25.795Z",
+        "modificada": "2024-05-18T14:14:39.845Z"
+      },
+      {
+        "_id": "665b1dda49ea9b51b3f6c298",
+        "total": 31000,
+        "cash": 23000,
+        "transfer": 0,
+        "debt": 8000,
+        "pagadoReal": 23000,
+        "diferencia": 8000,
+        "creada": "2024-06-01T10:10:50.601Z",
+        "modificada": "2024-06-01T10:11:08.104Z"
+      },
+      {
+        "_id": "666dcd7f49ea9b51b309a4fe",
+        "total": 23000.4,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 23000.4,
+        "pagadoReal": 0,
+        "diferencia": 23000.4,
+        "creada": "2024-06-15T14:21:03.729Z",
+        "modificada": "2024-06-15T14:21:37.813Z"
+      },
+      {
+        "_id": "6676c84c49ea9b51b30fa0ab",
+        "total": 61000,
+        "cash": 45000,
+        "transfer": 0,
+        "debt": 16000,
+        "pagadoReal": 45000,
+        "diferencia": 16000,
+        "creada": "2024-06-22T09:49:16.669Z",
+        "modificada": "2024-06-22T09:51:56.558Z"
+      },
+      {
+        "_id": "66fbe9097daa425f20408faa",
+        "total": 80000,
+        "cash": 0,
+        "transfer": 7000,
+        "debt": 73000,
+        "pagadoReal": 7000,
+        "diferencia": 73000,
+        "creada": "2024-10-01T09:20:25.730Z",
+        "modificada": "2024-10-02T09:30:04.276Z"
+      },
+      {
+        "_id": "6749fba24caa10ffd70d29ee",
+        "total": 45000,
+        "cash": 15000,
+        "transfer": 10000,
+        "debt": 20000,
+        "pagadoReal": 25000,
+        "diferencia": 20000,
+        "creada": "2024-11-29T14:36:34.023Z",
+        "modificada": "2025-11-19T12:26:01.415Z"
+      }
+    ],
+    "cliente": "Fernando Ferreyra",
+    "cantidadOrdenes": 9
+  },
+  {
+    "_id": "68839625a91fb5f07201e87d",
+    "totalDiferenciaCliente": 135846,
+    "ordenes": [
+      {
+        "_id": "69cfce9683583c1a4bb15c35",
+        "total": 108440,
+        "cash": 0,
+        "transfer": 12844,
+        "debt": 95596,
+        "pagadoReal": 12844,
+        "diferencia": 95596,
+        "creada": "2026-04-03T11:28:38.289Z",
+        "modificada": "2026-04-05T11:53:04.311Z"
+      },
+      {
+        "_id": "69d133e783583c1a4bb2b4d9",
+        "total": 40250,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 40250,
+        "pagadoReal": 0,
+        "diferencia": 40250,
+        "creada": "2026-04-04T12:53:11.293Z",
+        "modificada": "2026-04-04T12:53:53.304Z"
+      }
+    ],
+    "cliente": "Jazmin rivera",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "67cf0e63398553c711fb16de",
+    "totalDiferenciaCliente": 132000,
+    "ordenes": [
+      {
+        "_id": "69d12d8983583c1a4bb2aa7e",
+        "total": 132000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 132000,
+        "pagadoReal": 0,
+        "diferencia": 132000,
+        "creada": "2026-04-04T12:26:01.816Z",
+        "modificada": "2026-04-04T12:26:46.492Z"
+      }
+    ],
+    "cliente": "granja  moni",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "64013bbf12478b7ac3548769",
+    "totalDiferenciaCliente": 124000,
+    "ordenes": [
+      {
+        "_id": "69d2596a83583c1a4bb35cf4",
+        "total": 124000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 124000,
+        "pagadoReal": 0,
+        "diferencia": 124000,
+        "creada": "2026-04-05T09:45:30.516Z",
+        "modificada": "2026-04-05T09:45:46.260Z"
+      }
+    ],
+    "cliente": "Javier Rohaly",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "648342392e381abd6319d6c5",
+    "totalDiferenciaCliente": 115800,
+    "ordenes": [
+      {
+        "_id": "693c3cfc527c55d9e1632566",
+        "total": 111000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 111000,
+        "pagadoReal": 0,
+        "diferencia": 111000,
+        "creada": "2025-12-12T13:04:12.574Z",
+        "modificada": "2025-12-12T13:04:38.729Z"
+      },
+      {
+        "_id": "69cc4bb683583c1a4bae5d4e",
+        "total": 4800,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 4800,
+        "pagadoReal": 0,
+        "diferencia": 4800,
+        "creada": "2026-03-31T19:33:26.597Z",
+        "modificada": "2026-03-31T19:33:39.094Z"
+      }
+    ],
+    "cliente": "Uma Pajon",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "648451a4e7ae5c53df9bef21",
+    "totalDiferenciaCliente": 114191,
+    "ordenes": [
+      {
+        "_id": "64c50a4365a72dbd11e9f4bf",
+        "total": 29189,
+        "cash": 20000,
+        "transfer": 0,
+        "debt": 9189,
+        "pagadoReal": 20000,
+        "diferencia": 9189,
+        "creada": "2023-07-29T09:46:59.478Z",
+        "modificada": "2023-11-06T20:19:29.516Z"
+      },
+      {
+        "_id": "680cd7925755b29a43124f0a",
+        "total": 105002,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 105002,
+        "pagadoReal": 0,
+        "diferencia": 105002,
+        "creada": "2025-04-26T09:54:42.917Z",
+        "modificada": "2025-04-26T09:56:28.615Z"
+      }
+    ],
+    "cliente": "Claudia Torrez",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "6778f2ee18bcbc307a5332b8",
+    "totalDiferenciaCliente": 111840,
+    "ordenes": [
+      {
+        "_id": "679e06fd2c9908d330bc6e3b",
+        "total": 241840,
+        "cash": 0,
+        "transfer": 140000,
+        "debt": 1840,
+        "pagadoReal": 140000,
+        "diferencia": 101840,
+        "creada": "2025-02-01T08:35:25.607Z",
+        "modificada": "2025-02-21T13:45:40.503Z"
+      },
+      {
+        "_id": "67e2aa8f398553c7110bf3bb",
+        "total": 52000,
+        "cash": 42000,
+        "transfer": 0,
+        "debt": 10000,
+        "pagadoReal": 42000,
+        "diferencia": 10000,
+        "creada": "2025-03-25T10:07:27.539Z",
+        "modificada": "2025-03-26T17:53:03.286Z"
+      }
+    ],
+    "cliente": "Teresa edgar",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "64c10cf265a72dbd11df6faa",
+    "totalDiferenciaCliente": 104870,
+    "ordenes": [
+      {
+        "_id": "69d0f99983583c1a4bb24fe4",
+        "total": 257620,
+        "cash": 120200,
+        "transfer": 32550,
+        "debt": 104870,
+        "pagadoReal": 152750,
+        "diferencia": 104870,
+        "creada": "2026-04-04T08:44:25.541Z",
+        "modificada": "2026-04-05T12:51:37.512Z"
+      }
+    ],
+    "cliente": "JULIANA STICK",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "64a991a465a72dbd11a6f380",
+    "totalDiferenciaCliente": 104100,
+    "ordenes": [
+      {
+        "_id": "689df41cdf384571c025765b",
+        "total": 104100,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 104100,
+        "pagadoReal": 0,
+        "diferencia": 104100,
+        "creada": "2025-08-14T11:35:08.129Z",
+        "modificada": "2025-08-15T07:14:19.118Z"
+      }
+    ],
+    "cliente": "Guido Juarez",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "644927cbfab81a5394db34f8",
+    "totalDiferenciaCliente": 101500,
+    "ordenes": [
+      {
+        "_id": "67485e994caa10ffd70b5af6",
+        "total": 60500,
+        "cash": 0,
+        "transfer": 18000,
+        "debt": 42500,
+        "pagadoReal": 18000,
+        "diferencia": 42500,
+        "creada": "2024-11-28T09:14:17.992Z",
+        "modificada": "2025-01-15T23:07:19.364Z"
+      },
+      {
+        "_id": "6786600e567f9077e8a8cabb",
+        "total": 39000,
+        "cash": 15000,
+        "transfer": 0,
+        "debt": 24000,
+        "pagadoReal": 15000,
+        "diferencia": 24000,
+        "creada": "2025-01-14T10:01:02.612Z",
+        "modificada": "2025-01-15T05:02:43.733Z"
+      },
+      {
+        "_id": "6790c279567f9077e8b0f186",
+        "total": 62000,
+        "cash": 30000,
+        "transfer": 0,
+        "debt": 32000,
+        "pagadoReal": 30000,
+        "diferencia": 32000,
+        "creada": "2025-01-22T07:03:37.188Z",
+        "modificada": "2025-01-24T21:33:24.106Z"
+      },
+      {
+        "_id": "679b6b9a2c9908d330baf897",
+        "total": 38000,
+        "cash": 35000,
+        "transfer": 0,
+        "debt": 3000,
+        "pagadoReal": 35000,
+        "diferencia": 3000,
+        "creada": "2025-01-30T09:07:54.555Z",
+        "modificada": "2025-01-31T08:43:11.637Z"
+      }
+    ],
+    "cliente": "Debora Ledesma",
+    "cantidadOrdenes": 4
+  },
+  {
+    "_id": "67d85404398553c71102caea",
+    "totalDiferenciaCliente": 86600,
+    "ordenes": [
+      {
+        "_id": "69b2d72c96e8bc5dbf518afb",
+        "total": 64000,
+        "cash": 0,
+        "transfer": 42400,
+        "debt": 21600,
+        "pagadoReal": 42400,
+        "diferencia": 21600,
+        "creada": "2026-03-12T12:09:32.382Z",
+        "modificada": "2026-03-27T17:47:34.874Z"
+      },
+      {
+        "_id": "69c6b1ad83583c1a4bac5dcd",
+        "total": 65000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 65000,
+        "pagadoReal": 0,
+        "diferencia": 65000,
+        "creada": "2026-03-27T13:34:53.267Z",
+        "modificada": "2026-03-27T13:35:32.675Z"
+      }
+    ],
+    "cliente": "rocio ferreyra",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "64104af139a8f3c80efe353e",
+    "totalDiferenciaCliente": 85000.8,
+    "ordenes": [
+      {
+        "_id": "666994e949ea9b51b305680c",
+        "total": 42500.4,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 42500.399999999994,
+        "pagadoReal": 0,
+        "diferencia": 42500.4,
+        "creada": "2024-06-12T09:30:33.515Z",
+        "modificada": "2026-04-06T12:19:07.965Z"
+      },
+      {
+        "_id": "666d747849ea9b51b3090bcf",
+        "total": 42500.4,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 42500.399999999994,
+        "pagadoReal": 0,
+        "diferencia": 42500.4,
+        "creada": "2024-06-15T08:01:12.805Z",
+        "modificada": "2026-04-06T12:19:07.965Z"
+      }
+    ],
+    "cliente": "jose diaz",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "681516a65755b29a4319b140",
+    "totalDiferenciaCliente": 83400,
+    "ordenes": [
+      {
+        "_id": "690b9058ad2aa53d6ab7a3af",
+        "total": 32500,
+        "cash": 0,
+        "transfer": 30000,
+        "debt": 2500,
+        "pagadoReal": 30000,
+        "diferencia": 2500,
+        "creada": "2025-11-05T14:58:48.923Z",
+        "modificada": "2025-11-12T08:32:45.363Z"
+      },
+      {
+        "_id": "6955264911fafbbb3e47b97e",
+        "total": 18900,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 18900,
+        "pagadoReal": 0,
+        "diferencia": 18900,
+        "creada": "2025-12-31T10:34:01.993Z",
+        "modificada": "2026-01-01T20:01:46.451Z"
+      },
+      {
+        "_id": "6964fcf411fafbbb3e542f47",
+        "total": 62000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 62000,
+        "pagadoReal": 0,
+        "diferencia": 62000,
+        "creada": "2026-01-12T10:53:56.515Z",
+        "modificada": "2026-01-13T08:46:13.559Z"
+      }
+    ],
+    "cliente": "VICTOR CARDOSO",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "641b2fd270ce4bb8d20cc609",
+    "totalDiferenciaCliente": 83250,
+    "ordenes": [
+      {
+        "_id": "69cd48af83583c1a4baf113d",
+        "total": 83250,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 83250,
+        "pagadoReal": 0,
+        "diferencia": 83250,
+        "creada": "2026-04-01T13:32:47.828Z",
+        "modificada": "2026-04-01T13:33:39.340Z"
+      }
+    ],
+    "cliente": "Marta Astudillo",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "68cfeaec21151ab29215ac72",
+    "totalDiferenciaCliente": 81500,
+    "ordenes": [
+      {
+        "_id": "69ce959c83583c1a4bb0026b",
+        "total": 81500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 81500,
+        "pagadoReal": 0,
+        "diferencia": 81500,
+        "creada": "2026-04-02T13:13:16.611Z",
+        "modificada": "2026-04-02T13:15:00.253Z"
+      }
+    ],
+    "cliente": "Nati  parrilla",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "65d373e15a804997952287fb",
+    "totalDiferenciaCliente": 80860,
+    "ordenes": [
+      {
+        "_id": "676ab8965406ebf6219e8035",
+        "total": 101860,
+        "cash": 1000,
+        "transfer": 20000,
+        "debt": 80860,
+        "pagadoReal": 21000,
+        "diferencia": 80860,
+        "creada": "2024-12-24T10:35:18.366Z",
+        "modificada": "2025-04-07T09:22:03.566Z"
+      }
+    ],
+    "cliente": "nemias coronel",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "652fdd5ccec0b1d5b03ad35a",
+    "totalDiferenciaCliente": 79605,
+    "ordenes": [
+      {
+        "_id": "69245d8b5a707dbdcd0605b3",
+        "total": 44450,
+        "cash": 0,
+        "transfer": 39645,
+        "debt": 4805,
+        "pagadoReal": 39645,
+        "diferencia": 4805,
+        "creada": "2025-11-24T10:28:43.878Z",
+        "modificada": "2025-12-09T11:07:08.447Z"
+      },
+      {
+        "_id": "69259efe5a707dbdcd0756e9",
+        "total": 52600,
+        "cash": 0,
+        "transfer": 45000,
+        "debt": 7600,
+        "pagadoReal": 45000,
+        "diferencia": 7600,
+        "creada": "2025-11-25T09:20:14.951Z",
+        "modificada": "2026-03-25T18:55:25.008Z"
+      },
+      {
+        "_id": "6926f5535a707dbdcd08ab20",
+        "total": 36400,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 36400,
+        "pagadoReal": 0,
+        "diferencia": 36400,
+        "creada": "2025-11-26T09:40:51.866Z",
+        "modificada": "2025-11-26T09:41:19.687Z"
+      },
+      {
+        "_id": "692987e35a707dbdcd0c020e",
+        "total": 30800,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 30800.000000000004,
+        "pagadoReal": 0,
+        "diferencia": 30800,
+        "creada": "2025-11-28T08:30:43.607Z",
+        "modificada": "2026-04-06T12:19:14.090Z"
+      }
+    ],
+    "cliente": "Romina Romanos",
+    "cantidadOrdenes": 4
+  },
+  {
+    "_id": "6761401a5406ebf62192b08b",
+    "totalDiferenciaCliente": 78860,
+    "ordenes": [
+      {
+        "_id": "69c1447a83583c1a4ba9ea8a",
+        "total": 68750,
+        "cash": 0,
+        "transfer": 40000,
+        "debt": 28750,
+        "pagadoReal": 40000,
+        "diferencia": 28750,
+        "creada": "2026-03-23T10:47:38.462Z",
+        "modificada": "2026-03-23T16:35:27.845Z"
+      },
+      {
+        "_id": "69c28f5783583c1a4baa3b61",
+        "total": 62000,
+        "cash": 50000,
+        "transfer": 0,
+        "debt": 12000,
+        "pagadoReal": 50000,
+        "diferencia": 12000,
+        "creada": "2026-03-24T10:19:19.554Z",
+        "modificada": "2026-03-30T20:13:54.186Z"
+      },
+      {
+        "_id": "69ca760a83583c1a4bad51e7",
+        "total": 38110,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 38110,
+        "pagadoReal": 0,
+        "diferencia": 38110,
+        "creada": "2026-03-30T10:09:30.703Z",
+        "modificada": "2026-03-30T10:09:45.316Z"
+      }
+    ],
+    "cliente": "Leo Supermercado Dragon",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "63e55bba6d28ed39623a3647",
+    "totalDiferenciaCliente": 78000,
+    "ordenes": [
+      {
+        "_id": "69340b34527c55d9e159e42f",
+        "total": 49000,
+        "cash": 0,
+        "transfer": 46000,
+        "debt": 3000,
+        "pagadoReal": 46000,
+        "diferencia": 3000,
+        "creada": "2025-12-06T07:53:40.698Z",
+        "modificada": "2026-03-16T10:05:03.809Z"
+      },
+      {
+        "_id": "6937fe8c527c55d9e15e0145",
+        "total": 50000,
+        "cash": 0,
+        "transfer": 25000,
+        "debt": 25000,
+        "pagadoReal": 25000,
+        "diferencia": 25000,
+        "creada": "2025-12-09T07:48:44.118Z",
+        "modificada": "2026-03-20T08:44:47.759Z"
+      },
+      {
+        "_id": "6939976e527c55d9e15eebac",
+        "total": 50000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 50000,
+        "pagadoReal": 0,
+        "diferencia": 50000,
+        "creada": "2025-12-10T12:53:18.371Z",
+        "modificada": "2025-12-11T08:10:46.055Z"
+      }
+    ],
+    "cliente": "Luisa Arias",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "66ab77dd6d80bb93f95b0f9d",
+    "totalDiferenciaCliente": 77750,
+    "ordenes": [
+      {
+        "_id": "6954fe8711fafbbb3e4771f6",
+        "total": 317750,
+        "cash": 90000,
+        "transfer": 150000,
+        "debt": 77750,
+        "pagadoReal": 240000,
+        "diferencia": 77750,
+        "creada": "2025-12-31T07:44:23.059Z",
+        "modificada": "2026-01-12T15:17:24.999Z"
+      }
+    ],
+    "cliente": "Mrtin Supermercado",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "63f6a59c253d2c025973855e",
+    "totalDiferenciaCliente": 72820,
+    "ordenes": [
+      {
+        "_id": "69aae9b496e8bc5dbf4b86e9",
+        "total": 39750,
+        "cash": 0,
+        "transfer": 30000,
+        "debt": 9750,
+        "pagadoReal": 30000,
+        "diferencia": 9750,
+        "creada": "2026-03-06T11:50:28.432Z",
+        "modificada": "2026-03-14T19:19:15.854Z"
+      },
+      {
+        "_id": "69b54cec96e8bc5dbf52849a",
+        "total": 63070,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 63070,
+        "pagadoReal": 0,
+        "diferencia": 63070,
+        "creada": "2026-03-14T08:56:28.710Z",
+        "modificada": "2026-03-14T08:56:58.047Z"
+      }
+    ],
+    "cliente": "Fernando Gamarra",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "65cac3285a804997950fed54",
+    "totalDiferenciaCliente": 65000,
+    "ordenes": [
+      {
+        "_id": "69cfc8e783583c1a4bb157cf",
+        "total": 65000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 65000,
+        "pagadoReal": 0,
+        "diferencia": 65000,
+        "creada": "2026-04-03T11:04:23.907Z",
+        "modificada": "2026-04-03T11:04:32.145Z"
+      }
+    ],
+    "cliente": "daiana  santa maria",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "68652c0a9ebc9f307011108e",
+    "totalDiferenciaCliente": 64000,
+    "ordenes": [
+      {
+        "_id": "69c7e09283583c1a4bacb4fa",
+        "total": 64000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 64000,
+        "pagadoReal": 0,
+        "diferencia": 64000,
+        "creada": "2026-03-28T11:07:14.118Z",
+        "modificada": "2026-03-28T11:07:29.105Z"
+      }
+    ],
+    "cliente": "POLLERIA DON SIMON",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "6486f72ee7ae5c53dfac388b",
+    "totalDiferenciaCliente": 58000,
+    "ordenes": [
+      {
+        "_id": "6735d7126659a4978d8febd9",
+        "total": 58000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 58000,
+        "pagadoReal": 0,
+        "diferencia": 58000,
+        "creada": "2024-11-14T07:55:14.107Z",
+        "modificada": "2024-11-14T07:55:31.706Z"
+      }
+    ],
+    "cliente": "Edu Irigoin",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "68fa17a6ad2aa53d6aa39997",
+    "totalDiferenciaCliente": 55000,
+    "ordenes": [
+      {
+        "_id": "69ce968b83583c1a4bb0036d",
+        "total": 33000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 33000,
+        "pagadoReal": 0,
+        "diferencia": 33000,
+        "creada": "2026-04-02T13:17:15.713Z",
+        "modificada": "2026-04-02T13:17:36.466Z"
+      },
+      {
+        "_id": "69d12dcb83583c1a4bb2aabd",
+        "total": 22000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 22000,
+        "pagadoReal": 0,
+        "diferencia": 22000,
+        "creada": "2026-04-04T12:27:07.019Z",
+        "modificada": "2026-04-04T12:27:36.561Z"
+      }
+    ],
+    "cliente": "Marcela Santa Maria de Oro",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "63e7af03c6184b49ea704ffe",
+    "totalDiferenciaCliente": 47000,
+    "ordenes": [
+      {
+        "_id": "67e40499398553c7110d7281",
+        "total": 90000,
+        "cash": 0,
+        "transfer": 65000,
+        "debt": 25000,
+        "pagadoReal": 65000,
+        "diferencia": 25000,
+        "creada": "2025-03-26T10:43:53.018Z",
+        "modificada": "2025-04-19T08:50:53.724Z"
+      },
+      {
+        "_id": "67e46b18398553c7110d9ec6",
+        "total": 94000,
+        "cash": 66000,
+        "transfer": 18000,
+        "debt": 10000,
+        "pagadoReal": 84000,
+        "diferencia": 10000,
+        "creada": "2025-03-26T18:01:12.704Z",
+        "modificada": "2025-03-26T19:05:14.891Z"
+      },
+      {
+        "_id": "68bc4f5cdf384571c0428c06",
+        "total": 52000,
+        "cash": 0,
+        "transfer": 40000,
+        "debt": 12000,
+        "pagadoReal": 40000,
+        "diferencia": 12000,
+        "creada": "2025-09-06T12:12:28.504Z",
+        "modificada": "2025-09-08T08:30:15.005Z"
+      }
+    ],
+    "cliente": "Analia Ferreyra",
+    "cantidadOrdenes": 3
+  },
+  {
+    "_id": "64392f571708e5ab49421430",
+    "totalDiferenciaCliente": 45700,
+    "ordenes": [
+      {
+        "_id": "65d4893e5a804997952545f3",
+        "total": 67000,
+        "cash": 7300,
+        "transfer": 14000,
+        "debt": 45700,
+        "pagadoReal": 21300,
+        "diferencia": 45700,
+        "creada": "2024-02-20T08:13:02.603Z",
+        "modificada": "2025-02-14T12:08:33.806Z"
+      }
+    ],
+    "cliente": "Raquel Carrasco",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "69174d2c000ee454c15c061a",
+    "totalDiferenciaCliente": 45240,
+    "ordenes": [
+      {
+        "_id": "69d1259b83583c1a4bb29e17",
+        "total": 45240,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 45240,
+        "pagadoReal": 0,
+        "diferencia": 45240,
+        "creada": "2026-04-04T11:52:11.237Z",
+        "modificada": "2026-04-04T11:53:33.666Z"
+      }
+    ],
+    "cliente": "Ailen Menese",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "690df76964c91b18e9b08beb",
+    "totalDiferenciaCliente": 43800,
+    "ordenes": [
+      {
+        "_id": "69becb8483583c1a4ba938dd",
+        "total": 43800,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 43800,
+        "pagadoReal": 0,
+        "diferencia": 43800,
+        "creada": "2026-03-21T13:47:00.280Z",
+        "modificada": "2026-03-21T13:48:11.252Z"
+      }
+    ],
+    "cliente": "Maria  MNK Burger",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "642ed070687c5b57865105ae",
+    "totalDiferenciaCliente": 41108,
+    "ordenes": [
+      {
+        "_id": "6934210b527c55d9e15a0b90",
+        "total": 126000,
+        "cash": 87332,
+        "transfer": 0,
+        "debt": 38668,
+        "pagadoReal": 87332,
+        "diferencia": 38668,
+        "creada": "2025-12-06T09:26:51.543Z",
+        "modificada": "2025-12-06T17:05:14.308Z"
+      },
+      {
+        "_id": "69c7eb5283583c1a4bacc5f9",
+        "total": 14640,
+        "cash": 12200,
+        "transfer": 0,
+        "debt": 2440,
+        "pagadoReal": 12200,
+        "diferencia": 2440,
+        "creada": "2026-03-28T11:53:06.311Z",
+        "modificada": "2026-03-28T11:55:40.257Z"
+      }
+    ],
+    "cliente": "Dani Arroyados",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "645cac114b101dbceac8dbab",
+    "totalDiferenciaCliente": 40140,
+    "ordenes": [
+      {
+        "_id": "690c8fddad2aa53d6ab8111e",
+        "total": 90660,
+        "cash": 0,
+        "transfer": 50520,
+        "debt": 40140,
+        "pagadoReal": 50520,
+        "diferencia": 40140,
+        "creada": "2025-11-06T09:09:01.219Z",
+        "modificada": "2026-01-06T18:48:33.997Z"
+      }
+    ],
+    "cliente": "Dani Carnicero",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "64468853f79aad4e21489498",
+    "totalDiferenciaCliente": 40000,
+    "ordenes": [
+      {
+        "_id": "6890a7abc18d86f961deb95a",
+        "total": 87000,
+        "cash": 0,
+        "transfer": 47000,
+        "debt": 40000,
+        "pagadoReal": 47000,
+        "diferencia": 40000,
+        "creada": "2025-08-04T09:29:31.582Z",
+        "modificada": "2026-02-18T07:35:25.523Z"
+      }
+    ],
+    "cliente": "Guido Martinez",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "67a4bcab2c9908d330c29b5b",
+    "totalDiferenciaCliente": 33000,
+    "ordenes": [
+      {
+        "_id": "69ce97f683583c1a4bb01377",
+        "total": 33000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 33000,
+        "pagadoReal": 0,
+        "diferencia": 33000,
+        "creada": "2026-04-02T13:23:18.091Z",
+        "modificada": "2026-04-02T13:24:04.179Z"
+      }
+    ],
+    "cliente": "CAROLINA  ALTAMIRANO",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "6884ce49a91fb5f07202d897",
+    "totalDiferenciaCliente": 30000,
+    "ordenes": [
+      {
+        "_id": "692b32475a707dbdcd131d1b",
+        "total": 30000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 30000,
+        "pagadoReal": 0,
+        "diferencia": 30000,
+        "creada": "2025-11-29T14:49:59.240Z",
+        "modificada": "2025-11-29T14:56:53.961Z"
+      }
+    ],
+    "cliente": "Giselle  Benitez",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "65783bf198125cb40fda0cb0",
+    "totalDiferenciaCliente": 28000,
+    "ordenes": [
+      {
+        "_id": "697a27d1c8f8fe10bbfdc30c",
+        "total": 28000,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 28000,
+        "pagadoReal": 0,
+        "diferencia": 28000,
+        "creada": "2026-01-28T12:14:25.482Z",
+        "modificada": "2026-01-28T12:16:13.267Z"
+      }
+    ],
+    "cliente": "Pablo Rodriguez",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "643ed8b76d82b8d7fa816a15",
+    "totalDiferenciaCliente": 23115,
+    "ordenes": [
+      {
+        "_id": "676af6865406ebf6219f5530",
+        "total": 7480,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 7480,
+        "pagadoReal": 0,
+        "diferencia": 7480,
+        "creada": "2024-12-24T14:59:34.193Z",
+        "modificada": "2025-02-17T09:30:20.747Z"
+      },
+      {
+        "_id": "67703c3e5406ebf621a35e55",
+        "total": 15635,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 16225.000000000002,
+        "pagadoReal": 0,
+        "diferencia": 15635,
+        "creada": "2024-12-28T14:58:22.497Z",
+        "modificada": "2026-04-06T12:19:14.090Z"
+      }
+    ],
+    "cliente": "Jesus Galeano",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "63b3514ac8417812a2fc44c3",
+    "totalDiferenciaCliente": 20000,
+    "ordenes": [
+      {
+        "_id": "68ea452a21151ab2922ef51d",
+        "total": 36960,
+        "cash": 7250,
+        "transfer": 26960,
+        "debt": 2750,
+        "pagadoReal": 34210,
+        "diferencia": 2750,
+        "creada": "2025-10-11T08:53:14.255Z",
+        "modificada": "2025-11-23T10:26:13.071Z"
+      },
+      {
+        "_id": "691ef25d000ee454c16340cc",
+        "total": 138000,
+        "cash": 44750,
+        "transfer": 76000,
+        "debt": 17250,
+        "pagadoReal": 120750,
+        "diferencia": 17250,
+        "creada": "2025-11-20T07:50:05.841Z",
+        "modificada": "2026-02-18T21:23:44.559Z"
+      }
+    ],
+    "cliente": "Roque Barrios",
+    "cantidadOrdenes": 2
+  },
+  {
+    "_id": "63ef68cdc6184b49ea73d9f3",
+    "totalDiferenciaCliente": 16500,
+    "ordenes": [
+      {
+        "_id": "69ce9fdc83583c1a4bb014c8",
+        "total": 16500,
+        "cash": 0,
+        "transfer": 0,
+        "debt": 16500,
+        "pagadoReal": 0,
+        "diferencia": 16500,
+        "creada": "2026-04-02T13:57:00.897Z",
+        "modificada": "2026-04-02T13:57:31.355Z"
+      }
+    ],
+    "cliente": "Erica Alicia",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "683593139547cc6c500fc12b",
+    "totalDiferenciaCliente": 12690,
+    "ordenes": [
+      {
+        "_id": "694aa09b11fafbbb3e3da03a",
+        "total": 54000,
+        "cash": 0,
+        "transfer": 41310,
+        "debt": 12690,
+        "pagadoReal": 41310,
+        "diferencia": 12690,
+        "creada": "2025-12-23T11:00:59.717Z",
+        "modificada": "2026-03-27T08:17:30.399Z"
+      }
+    ],
+    "cliente": "Daniela Rosa",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "67a3861d2c9908d330c16aec",
+    "totalDiferenciaCliente": 9610,
+    "ordenes": [
+      {
+        "_id": "694ad15511fafbbb3e3e2d51",
+        "total": 193050,
+        "cash": 33440,
+        "transfer": 150000,
+        "debt": 9610,
+        "pagadoReal": 183440,
+        "diferencia": 9610,
+        "creada": "2025-12-23T14:28:53.684Z",
+        "modificada": "2026-02-15T08:23:12.158Z"
+      }
+    ],
+    "cliente": "ABEL AGUILAR",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "63e552f16d28ed39623a34b9",
+    "totalDiferenciaCliente": 5180,
+    "ordenes": [
+      {
+        "_id": "650eb5cb63bab795a9b301eb",
+        "total": 20680,
+        "cash": 15500,
+        "transfer": 0,
+        "debt": 5180,
+        "pagadoReal": 15500,
+        "diferencia": 5180,
+        "creada": "2023-09-23T06:54:20.365Z",
+        "modificada": "2023-11-06T20:19:29.516Z"
+      }
+    ],
+    "cliente": "Mencho Baltore",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "68bed7e7df384571c0444b75",
+    "totalDiferenciaCliente": 3000,
+    "ordenes": [
+      {
+        "_id": "6972ae25c8f8fe10bbf4b0f7",
+        "total": 44000,
+        "cash": 41000,
+        "transfer": 0,
+        "debt": 3000,
+        "pagadoReal": 41000,
+        "diferencia": 3000,
+        "creada": "2026-01-22T20:09:25.400Z",
+        "modificada": "2026-01-22T20:09:25.400Z"
+      }
+    ],
+    "cliente": "Marcela  Paredes",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "652a611e50fbc9f198337eb5",
+    "totalDiferenciaCliente": 2000,
+    "ordenes": [
+      {
+        "_id": "68c313477cd2e36b52c32cb2",
+        "total": 22000,
+        "cash": 20000,
+        "transfer": 0,
+        "debt": 2000,
+        "pagadoReal": 20000,
+        "diferencia": 2000,
+        "creada": "2025-09-11T15:21:59.430Z",
+        "modificada": "2025-09-12T08:26:39.309Z"
+      }
+    ],
+    "cliente": "Maria Moreno",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "697e31dec8f8fe10bb023864",
+    "totalDiferenciaCliente": 1050,
+    "ordenes": [
+      {
+        "_id": "697e3234c8f8fe10bb023933",
+        "total": 25050,
+        "cash": 24000,
+        "transfer": 0,
+        "debt": 1050,
+        "pagadoReal": 24000,
+        "diferencia": 1050,
+        "creada": "2026-01-31T13:47:48.463Z",
+        "modificada": "2026-02-02T06:48:16.840Z"
+      }
+    ],
+    "cliente": "Juan Carlos  Agusto",
+    "cantidadOrdenes": 1
+  },
+  {
+    "_id": "644ba381fab81a5394e2e755",
+    "totalDiferenciaCliente": 7.275957614183426e-12,
+    "ordenes": [
+      {
+        "_id": "648c48b8435bbde2a0459b27",
+        "total": 42000.12,
+        "cash": 30000.12,
+        "transfer": 12000,
+        "debt": 0,
+        "pagadoReal": 42000.119999999995,
+        "diferencia": 7.275957614183426e-12,
+        "creada": "2023-06-16T08:34:16.691Z",
+        "modificada": "2026-04-06T12:11:19.996Z"
+      }
+    ],
+    "cliente": "Marcelo Albarez Franses",
+    "cantidadOrdenes": 1
+  }
+]

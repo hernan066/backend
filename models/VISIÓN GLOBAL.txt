@@ -1,0 +1,9 @@
+Data (BusinessEntity, Event, Transaction)
+        ↓
+Analytics & Rules
+        ↓
+ClientAccount (state)
+        ↓
+ClientMetricsSnapshot (cache)
+        ↓
+UI / Dashboards / Alerts

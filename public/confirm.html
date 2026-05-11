@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirmar Email</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="container__msg">
+        <h2> ✅Email confirmado correctamente</h2>
+        <p>Sera direccionado automáticamente a la pagina de ingreso, si eso no ocurre, presione el siguiente enlace</p>
+        <a
+          href="https://www.distribuidora-ringo.com.ar/#/usuario/login"
+          target="_blank"
+          rel="noopener noreferrer"
+          
+          >Volver a iniciar sesión</a
+        >
+      </div>
+    </div>
+    <script>
+        setTimeout(() => {
+            window.location.replace('https://www.distribuidora-ringo.com.ar/#/usuario/login')
+        }, 5000);
+    </script> 
+  </body>
+</html>

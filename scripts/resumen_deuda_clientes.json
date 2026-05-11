@@ -1,0 +1,623 @@
+[
+  {
+    "_id": "6401e2e012478b7ac35557b6",
+    "cantidadOrdenes": 13,
+    "cliente": "Fatima Caceres",
+    "deudaTotalFacturada": 2642450,
+    "pagadoTotal": 950090,
+    "diferenciaReal": 1692360,
+    "deudaSistemaViejo": 1692360
+  },
+  {
+    "_id": "6846c81c9547cc6c501f98a1",
+    "cantidadOrdenes": 7,
+    "cliente": "Franco  Carnicero",
+    "deudaTotalFacturada": 2420765,
+    "pagadoTotal": 773440,
+    "diferenciaReal": 1647325,
+    "deudaSistemaViejo": 1647325
+  },
+  {
+    "_id": "68691a0c9ebc9f307015cef8",
+    "cantidadOrdenes": 3,
+    "cliente": "parrilla salguero",
+    "deudaTotalFacturada": 1526600,
+    "pagadoTotal": 40680,
+    "diferenciaReal": 1485920,
+    "deudaSistemaViejo": 1485920
+  },
+  {
+    "_id": "643ecba06d82b8d7fa815a8a",
+    "cantidadOrdenes": 16,
+    "cliente": "jonatan  romanos",
+    "deudaTotalFacturada": 2400010,
+    "pagadoTotal": 1296142.6,
+    "diferenciaReal": 1103867.4,
+    "deudaSistemaViejo": 916867.4
+  },
+  {
+    "_id": "63e571856d28ed39623a3999",
+    "cantidadOrdenes": 4,
+    "cliente": "Roxana Cordoba",
+    "deudaTotalFacturada": 1828000,
+    "pagadoTotal": 748000,
+    "diferenciaReal": 1080000,
+    "deudaSistemaViejo": 1080000
+  },
+  {
+    "_id": "6429635e4bfa37755def6a55",
+    "cantidadOrdenes": 17,
+    "cliente": "Jose Sebastian Gomez",
+    "deudaTotalFacturada": 1946440,
+    "pagadoTotal": 884830,
+    "diferenciaReal": 1061610,
+    "deudaSistemaViejo": 1061610
+  },
+  {
+    "_id": "6411ac82ebc21157c083a05f",
+    "cantidadOrdenes": 7,
+    "cliente": "Rodrigo Martel",
+    "deudaTotalFacturada": 1410260.8,
+    "pagadoTotal": 577705,
+    "diferenciaReal": 832555.8,
+    "deudaSistemaViejo": 832555.8
+  },
+  {
+    "_id": "68da6dd421151ab2921e0043",
+    "cantidadOrdenes": 1,
+    "cliente": "CELSO SAN JOSE REMIGIO LOPEZ",
+    "deudaTotalFacturada": 737940,
+    "pagadoTotal": 36000,
+    "diferenciaReal": 701940,
+    "deudaSistemaViejo": 701940
+  },
+  {
+    "_id": "684ad3c99547cc6c5023c7bb",
+    "cantidadOrdenes": 9,
+    "cliente": "Ariel  Lopez",
+    "deudaTotalFacturada": 753185,
+    "pagadoTotal": 136430,
+    "diferenciaReal": 616755,
+    "deudaSistemaViejo": 616755
+  },
+  {
+    "_id": "6410316439a8f3c80efd6899",
+    "cantidadOrdenes": 8,
+    "cliente": "eduardo juncos",
+    "deudaTotalFacturada": 2116570,
+    "pagadoTotal": 1506255,
+    "diferenciaReal": 610315,
+    "deudaSistemaViejo": 610315
+  },
+  {
+    "_id": "63b35017c8417812a2fc446a",
+    "cantidadOrdenes": 8,
+    "cliente": "Viviana Flores",
+    "deudaTotalFacturada": 796100,
+    "pagadoTotal": 254300,
+    "diferenciaReal": 541800,
+    "deudaSistemaViejo": 541800
+  },
+  {
+    "_id": "640c4ca277c71dcb26e1fc7e",
+    "cantidadOrdenes": 7,
+    "cliente": "Edgardo Muñoz",
+    "deudaTotalFacturada": 690820,
+    "pagadoTotal": 158045,
+    "diferenciaReal": 532775,
+    "deudaSistemaViejo": 532775
+  },
+  {
+    "_id": "6427586cbd1fe7e8022da92d",
+    "cantidadOrdenes": 4,
+    "cliente": "Karen Ustarroz",
+    "deudaTotalFacturada": 626600,
+    "pagadoTotal": 151000,
+    "diferenciaReal": 475600,
+    "deudaSistemaViejo": 475600
+  },
+  {
+    "_id": "63b3504fc8417812a2fc4487",
+    "cantidadOrdenes": 2,
+    "cliente": "Laura Ruiz Diaz",
+    "deudaTotalFacturada": 785950,
+    "pagadoTotal": 400000,
+    "diferenciaReal": 385950,
+    "deudaSistemaViejo": 385950
+  },
+  {
+    "_id": "65bb724d5a80499795f22502",
+    "cantidadOrdenes": 3,
+    "cliente": "raquel paredes",
+    "deudaTotalFacturada": 484100,
+    "pagadoTotal": 113580,
+    "diferenciaReal": 370520,
+    "deudaSistemaViejo": 370520
+  },
+  {
+    "_id": "65c75d2b5a804997950b580a",
+    "cantidadOrdenes": 2,
+    "cliente": "dorotea  Itati",
+    "deudaTotalFacturada": 279000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 279000,
+    "deudaSistemaViejo": 279000
+  },
+  {
+    "_id": "641060a039a8f3c80efef120",
+    "cantidadOrdenes": 3,
+    "cliente": "Lucas Itati",
+    "deudaTotalFacturada": 622680,
+    "pagadoTotal": 351478,
+    "diferenciaReal": 271202,
+    "deudaSistemaViejo": 271202
+  },
+  {
+    "_id": "643695ec0f2e9aaad850d84d",
+    "cantidadOrdenes": 1,
+    "cliente": "Silver Mendoza",
+    "deudaTotalFacturada": 221190,
+    "pagadoTotal": 0,
+    "diferenciaReal": 221190,
+    "deudaSistemaViejo": 221190
+  },
+  {
+    "_id": "689dee07df384571c025749d",
+    "cantidadOrdenes": 1,
+    "cliente": "Veronica Nogeira Gediatrico",
+    "deudaTotalFacturada": 206000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 206000,
+    "deudaSistemaViejo": 206000
+  },
+  {
+    "_id": "640f329b44ae57c9de8bd7d8",
+    "cantidadOrdenes": 7,
+    "cliente": "consumidor  final",
+    "deudaTotalFacturada": 335320,
+    "pagadoTotal": 135500,
+    "diferenciaReal": 199820,
+    "deudaSistemaViejo": 199820
+  },
+  {
+    "_id": "64ad3e6565a72dbd11acf3a5",
+    "cantidadOrdenes": 4,
+    "cliente": "Claudio Garrigo",
+    "deudaTotalFacturada": 199780,
+    "pagadoTotal": 0,
+    "diferenciaReal": 199780,
+    "deudaSistemaViejo": 199780
+  },
+  {
+    "_id": "68e9466821151ab2922e94bc",
+    "cantidadOrdenes": 10,
+    "cliente": "Ricky Fernandez",
+    "deudaTotalFacturada": 222420,
+    "pagadoTotal": 30000,
+    "diferenciaReal": 192420,
+    "deudaSistemaViejo": 192420
+  },
+  {
+    "_id": "677ce99418bcbc307a5608d0",
+    "cantidadOrdenes": 1,
+    "cliente": "Leo Aguero",
+    "deudaTotalFacturada": 192000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 192000,
+    "deudaSistemaViejo": 192000
+  },
+  {
+    "_id": "643bdd6f1708e5ab4949c86a",
+    "cantidadOrdenes": 8,
+    "cliente": "Leonardo Miguel Putilla",
+    "deudaTotalFacturada": 936955,
+    "pagadoTotal": 768400,
+    "diferenciaReal": 168555,
+    "deudaSistemaViejo": 166590
+  },
+  {
+    "_id": "64ad49fb65a72dbd11ad48a1",
+    "cantidadOrdenes": 9,
+    "cliente": "Fernando Ferreyra",
+    "deudaTotalFacturada": 413565.4,
+    "pagadoTotal": 251600,
+    "diferenciaReal": 161965.4,
+    "deudaSistemaViejo": 159895.4
+  },
+  {
+    "_id": "68839625a91fb5f07201e87d",
+    "cantidadOrdenes": 2,
+    "cliente": "Jazmin rivera",
+    "deudaTotalFacturada": 148690,
+    "pagadoTotal": 12844,
+    "diferenciaReal": 135846,
+    "deudaSistemaViejo": 135846
+  },
+  {
+    "_id": "67cf0e63398553c711fb16de",
+    "cantidadOrdenes": 1,
+    "cliente": "granja  moni",
+    "deudaTotalFacturada": 132000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 132000,
+    "deudaSistemaViejo": 132000
+  },
+  {
+    "_id": "64013bbf12478b7ac3548769",
+    "cantidadOrdenes": 1,
+    "cliente": "Javier Rohaly",
+    "deudaTotalFacturada": 124000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 124000,
+    "deudaSistemaViejo": 124000
+  },
+  {
+    "_id": "648342392e381abd6319d6c5",
+    "cantidadOrdenes": 2,
+    "cliente": "Uma Pajon",
+    "deudaTotalFacturada": 115800,
+    "pagadoTotal": 0,
+    "diferenciaReal": 115800,
+    "deudaSistemaViejo": 115800
+  },
+  {
+    "_id": "648451a4e7ae5c53df9bef21",
+    "cantidadOrdenes": 2,
+    "cliente": "Claudia Torrez",
+    "deudaTotalFacturada": 134191,
+    "pagadoTotal": 20000,
+    "diferenciaReal": 114191,
+    "deudaSistemaViejo": 114191
+  },
+  {
+    "_id": "6778f2ee18bcbc307a5332b8",
+    "cantidadOrdenes": 2,
+    "cliente": "Teresa edgar",
+    "deudaTotalFacturada": 293840,
+    "pagadoTotal": 182000,
+    "diferenciaReal": 111840,
+    "deudaSistemaViejo": 11840
+  },
+  {
+    "_id": "64c10cf265a72dbd11df6faa",
+    "cantidadOrdenes": 1,
+    "cliente": "JULIANA STICK",
+    "deudaTotalFacturada": 257620,
+    "pagadoTotal": 152750,
+    "diferenciaReal": 104870,
+    "deudaSistemaViejo": 104870
+  },
+  {
+    "_id": "64a991a465a72dbd11a6f380",
+    "cantidadOrdenes": 1,
+    "cliente": "Guido Juarez",
+    "deudaTotalFacturada": 104100,
+    "pagadoTotal": 0,
+    "diferenciaReal": 104100,
+    "deudaSistemaViejo": 104100
+  },
+  {
+    "_id": "644927cbfab81a5394db34f8",
+    "cantidadOrdenes": 4,
+    "cliente": "Debora Ledesma",
+    "deudaTotalFacturada": 199500,
+    "pagadoTotal": 98000,
+    "diferenciaReal": 101500,
+    "deudaSistemaViejo": 101500
+  },
+  {
+    "_id": "67d85404398553c71102caea",
+    "cantidadOrdenes": 2,
+    "cliente": "rocio ferreyra",
+    "deudaTotalFacturada": 129000,
+    "pagadoTotal": 42400,
+    "diferenciaReal": 86600,
+    "deudaSistemaViejo": 86600
+  },
+  {
+    "_id": "64104af139a8f3c80efe353e",
+    "cantidadOrdenes": 2,
+    "cliente": "jose diaz",
+    "deudaTotalFacturada": 85000.8,
+    "pagadoTotal": 0,
+    "diferenciaReal": 85000.8,
+    "deudaSistemaViejo": 85000.8
+  },
+  {
+    "_id": "681516a65755b29a4319b140",
+    "cantidadOrdenes": 3,
+    "cliente": "VICTOR CARDOSO",
+    "deudaTotalFacturada": 113400,
+    "pagadoTotal": 30000,
+    "diferenciaReal": 83400,
+    "deudaSistemaViejo": 83400
+  },
+  {
+    "_id": "641b2fd270ce4bb8d20cc609",
+    "cantidadOrdenes": 1,
+    "cliente": "Marta Astudillo",
+    "deudaTotalFacturada": 83250,
+    "pagadoTotal": 0,
+    "diferenciaReal": 83250,
+    "deudaSistemaViejo": 83250
+  },
+  {
+    "_id": "68cfeaec21151ab29215ac72",
+    "cantidadOrdenes": 1,
+    "cliente": "Nati  parrilla",
+    "deudaTotalFacturada": 81500,
+    "pagadoTotal": 0,
+    "diferenciaReal": 81500,
+    "deudaSistemaViejo": 81500
+  },
+  {
+    "_id": "65d373e15a804997952287fb",
+    "cantidadOrdenes": 1,
+    "cliente": "nemias coronel",
+    "deudaTotalFacturada": 101860,
+    "pagadoTotal": 21000,
+    "diferenciaReal": 80860,
+    "deudaSistemaViejo": 80860
+  },
+  {
+    "_id": "652fdd5ccec0b1d5b03ad35a",
+    "cantidadOrdenes": 4,
+    "cliente": "Romina Romanos",
+    "deudaTotalFacturada": 164250,
+    "pagadoTotal": 84645,
+    "diferenciaReal": 79605,
+    "deudaSistemaViejo": 79605
+  },
+  {
+    "_id": "6761401a5406ebf62192b08b",
+    "cantidadOrdenes": 3,
+    "cliente": "Leo Supermercado Dragon",
+    "deudaTotalFacturada": 168860,
+    "pagadoTotal": 90000,
+    "diferenciaReal": 78860,
+    "deudaSistemaViejo": 78860
+  },
+  {
+    "_id": "63e55bba6d28ed39623a3647",
+    "cantidadOrdenes": 3,
+    "cliente": "Luisa Arias",
+    "deudaTotalFacturada": 149000,
+    "pagadoTotal": 71000,
+    "diferenciaReal": 78000,
+    "deudaSistemaViejo": 78000
+  },
+  {
+    "_id": "66ab77dd6d80bb93f95b0f9d",
+    "cantidadOrdenes": 1,
+    "cliente": "Mrtin Supermercado",
+    "deudaTotalFacturada": 317750,
+    "pagadoTotal": 240000,
+    "diferenciaReal": 77750,
+    "deudaSistemaViejo": 77750
+  },
+  {
+    "_id": "63f6a59c253d2c025973855e",
+    "cantidadOrdenes": 2,
+    "cliente": "Fernando Gamarra",
+    "deudaTotalFacturada": 102820,
+    "pagadoTotal": 30000,
+    "diferenciaReal": 72820,
+    "deudaSistemaViejo": 72820
+  },
+  {
+    "_id": "65cac3285a804997950fed54",
+    "cantidadOrdenes": 1,
+    "cliente": "daiana  santa maria",
+    "deudaTotalFacturada": 65000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 65000,
+    "deudaSistemaViejo": 65000
+  },
+  {
+    "_id": "68652c0a9ebc9f307011108e",
+    "cantidadOrdenes": 1,
+    "cliente": "POLLERIA DON SIMON",
+    "deudaTotalFacturada": 64000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 64000,
+    "deudaSistemaViejo": 64000
+  },
+  {
+    "_id": "6486f72ee7ae5c53dfac388b",
+    "cantidadOrdenes": 1,
+    "cliente": "Edu Irigoin",
+    "deudaTotalFacturada": 58000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 58000,
+    "deudaSistemaViejo": 58000
+  },
+  {
+    "_id": "68fa17a6ad2aa53d6aa39997",
+    "cantidadOrdenes": 2,
+    "cliente": "Marcela Santa Maria de Oro",
+    "deudaTotalFacturada": 55000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 55000,
+    "deudaSistemaViejo": 55000
+  },
+  {
+    "_id": "63e7af03c6184b49ea704ffe",
+    "cantidadOrdenes": 3,
+    "cliente": "Analia Ferreyra",
+    "deudaTotalFacturada": 236000,
+    "pagadoTotal": 189000,
+    "diferenciaReal": 47000,
+    "deudaSistemaViejo": 47000
+  },
+  {
+    "_id": "64392f571708e5ab49421430",
+    "cantidadOrdenes": 1,
+    "cliente": "Raquel Carrasco",
+    "deudaTotalFacturada": 67000,
+    "pagadoTotal": 21300,
+    "diferenciaReal": 45700,
+    "deudaSistemaViejo": 45700
+  },
+  {
+    "_id": "69174d2c000ee454c15c061a",
+    "cantidadOrdenes": 1,
+    "cliente": "Ailen Menese",
+    "deudaTotalFacturada": 45240,
+    "pagadoTotal": 0,
+    "diferenciaReal": 45240,
+    "deudaSistemaViejo": 45240
+  },
+  {
+    "_id": "690df76964c91b18e9b08beb",
+    "cantidadOrdenes": 1,
+    "cliente": "Maria  MNK Burger",
+    "deudaTotalFacturada": 43800,
+    "pagadoTotal": 0,
+    "diferenciaReal": 43800,
+    "deudaSistemaViejo": 43800
+  },
+  {
+    "_id": "642ed070687c5b57865105ae",
+    "cantidadOrdenes": 2,
+    "cliente": "Dani Arroyados",
+    "deudaTotalFacturada": 140640,
+    "pagadoTotal": 99532,
+    "diferenciaReal": 41108,
+    "deudaSistemaViejo": 41108
+  },
+  {
+    "_id": "645cac114b101dbceac8dbab",
+    "cantidadOrdenes": 1,
+    "cliente": "Dani Carnicero",
+    "deudaTotalFacturada": 90660,
+    "pagadoTotal": 50520,
+    "diferenciaReal": 40140,
+    "deudaSistemaViejo": 40140
+  },
+  {
+    "_id": "64468853f79aad4e21489498",
+    "cantidadOrdenes": 1,
+    "cliente": "Guido Martinez",
+    "deudaTotalFacturada": 87000,
+    "pagadoTotal": 47000,
+    "diferenciaReal": 40000,
+    "deudaSistemaViejo": 40000
+  },
+  {
+    "_id": "67a4bcab2c9908d330c29b5b",
+    "cantidadOrdenes": 1,
+    "cliente": "CAROLINA  ALTAMIRANO",
+    "deudaTotalFacturada": 33000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 33000,
+    "deudaSistemaViejo": 33000
+  },
+  {
+    "_id": "6884ce49a91fb5f07202d897",
+    "cantidadOrdenes": 1,
+    "cliente": "Giselle  Benitez",
+    "deudaTotalFacturada": 30000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 30000,
+    "deudaSistemaViejo": 30000
+  },
+  {
+    "_id": "65783bf198125cb40fda0cb0",
+    "cantidadOrdenes": 1,
+    "cliente": "Pablo Rodriguez",
+    "deudaTotalFacturada": 28000,
+    "pagadoTotal": 0,
+    "diferenciaReal": 28000,
+    "deudaSistemaViejo": 28000
+  },
+  {
+    "_id": "643ed8b76d82b8d7fa816a15",
+    "cantidadOrdenes": 2,
+    "cliente": "Jesus Galeano",
+    "deudaTotalFacturada": 23115,
+    "pagadoTotal": 0,
+    "diferenciaReal": 23115,
+    "deudaSistemaViejo": 23705
+  },
+  {
+    "_id": "63b3514ac8417812a2fc44c3",
+    "cantidadOrdenes": 2,
+    "cliente": "Roque Barrios",
+    "deudaTotalFacturada": 174960,
+    "pagadoTotal": 154960,
+    "diferenciaReal": 20000,
+    "deudaSistemaViejo": 20000
+  },
+  {
+    "_id": "63ef68cdc6184b49ea73d9f3",
+    "cantidadOrdenes": 1,
+    "cliente": "Erica Alicia",
+    "deudaTotalFacturada": 16500,
+    "pagadoTotal": 0,
+    "diferenciaReal": 16500,
+    "deudaSistemaViejo": 16500
+  },
+  {
+    "_id": "683593139547cc6c500fc12b",
+    "cantidadOrdenes": 1,
+    "cliente": "Daniela Rosa",
+    "deudaTotalFacturada": 54000,
+    "pagadoTotal": 41310,
+    "diferenciaReal": 12690,
+    "deudaSistemaViejo": 12690
+  },
+  {
+    "_id": "67a3861d2c9908d330c16aec",
+    "cantidadOrdenes": 1,
+    "cliente": "ABEL AGUILAR",
+    "deudaTotalFacturada": 193050,
+    "pagadoTotal": 183440,
+    "diferenciaReal": 9610,
+    "deudaSistemaViejo": 9610
+  },
+  {
+    "_id": "63e552f16d28ed39623a34b9",
+    "cantidadOrdenes": 1,
+    "cliente": "Mencho Baltore",
+    "deudaTotalFacturada": 20680,
+    "pagadoTotal": 15500,
+    "diferenciaReal": 5180,
+    "deudaSistemaViejo": 5180
+  },
+  {
+    "_id": "68bed7e7df384571c0444b75",
+    "cantidadOrdenes": 1,
+    "cliente": "Marcela  Paredes",
+    "deudaTotalFacturada": 44000,
+    "pagadoTotal": 41000,
+    "diferenciaReal": 3000,
+    "deudaSistemaViejo": 3000
+  },
+  {
+    "_id": "652a611e50fbc9f198337eb5",
+    "cantidadOrdenes": 1,
+    "cliente": "Maria Moreno",
+    "deudaTotalFacturada": 22000,
+    "pagadoTotal": 20000,
+    "diferenciaReal": 2000,
+    "deudaSistemaViejo": 2000
+  },
+  {
+    "_id": "697e31dec8f8fe10bb023864",
+    "cantidadOrdenes": 1,
+    "cliente": "Juan Carlos  Agusto",
+    "deudaTotalFacturada": 25050,
+    "pagadoTotal": 24000,
+    "diferenciaReal": 1050,
+    "deudaSistemaViejo": 1050
+  },
+  {
+    "_id": "644ba381fab81a5394e2e755",
+    "cantidadOrdenes": 1,
+    "cliente": "Marcelo Albarez Franses",
+    "deudaTotalFacturada": 42000.12,
+    "pagadoTotal": 42000.12,
+    "diferenciaReal": 0,
+    "deudaSistemaViejo": 0
+  }
+]

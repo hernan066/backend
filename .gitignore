@@ -1,0 +1,13 @@
+
+
+node_modules/
+
+.env
+.env.local
+.env.production
+
+uploads/productos/**.*
+uploads/usuarios/**.*
+
+logs
+.vscode
