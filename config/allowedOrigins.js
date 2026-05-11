@@ -1,4 +1,5 @@
 const allowedOrigins = [
+	/\.ringo-agromarket\.netlify\.app$/,
 	/\.dashboard\.ourmarket\.com$/,
 	/\.tpv\.ourmarket\.com$/,
 	/\.delivery\.ourmarket\.com$/,
